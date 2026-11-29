@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-11-29T08:51:47.593Z",
+  "updated_at": "2026-11-29T11:01:06.346Z",
   "items": [
+    {
+      "id": "85dd9255a825",
+      "url": "https://app.pixeling.io/login",
+      "kind": "web",
+      "title": "로그인 | Pixeling",
+      "site": "Pixeling",
+      "description": "Google 계정으로 간편하게 로그인하고 Pixeling을 시작하세요.",
+      "thumb": "media/r-f7121a4e/link_thumbs/85dd9255a825.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-10-13",
+      "last_date": "2026-11-29",
+      "dates": [
+        "2026-10-13",
+        "2026-11-29"
+      ],
+      "mention_count": 2,
+      "contexts": [],
+      "fetched_at": "2026-10-13T10:11:18.183Z"
+    },
     {
       "id": "9aad8135820e",
       "url": "https://forms.gle/uwPwVepcsc5PnPXe9",
@@ -2127,25 +2147,6 @@
       "site": "카카오톡채널 - 픽셀링",
       "description": "국내를 넘어 글로벌로 한계를 넘어 무한으로 \"픽셀링\"",
       "thumb": "media/r-f7121a4e/link_thumbs/47dc683a68ef.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-10-13",
-      "last_date": "2026-10-13",
-      "dates": [
-        "2026-10-13"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-10-13T10:11:18.183Z"
-    },
-    {
-      "id": "85dd9255a825",
-      "url": "https://app.pixeling.io/login",
-      "kind": "web",
-      "title": "로그인 | Pixeling",
-      "site": "Pixeling",
-      "description": "Google 계정으로 간편하게 로그인하고 Pixeling을 시작하세요.",
-      "thumb": "media/r-f7121a4e/link_thumbs/85dd9255a825.jpg",
       "reachable": true,
       "private": false,
       "first_date": "2026-10-13",
