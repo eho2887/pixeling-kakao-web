@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-11-30T01:50:49.872Z",
+  "updated_at": "2026-11-30T02:53:00.591Z",
   "items": [
+    {
+      "id": "c79aae53be17",
+      "url": "https://blog.naver.com/whdrn123/224454639465",
+      "kind": "blog",
+      "title": "부냥집사의 더 즐거운 IT : 네이버 블로그",
+      "site": "blog.naver.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-11-29",
+      "last_date": "2026-11-30",
+      "dates": [
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "mention_count": 2,
+      "contexts": [],
+      "fetched_at": "2026-11-29T07:11:44.559Z"
+    },
     {
       "id": "85dd9255a825",
       "url": "https://app.pixeling.io/login",
@@ -22,23 +40,6 @@
       "mention_count": 2,
       "contexts": [],
       "fetched_at": "2026-10-13T10:11:18.183Z"
-    },
-    {
-      "id": "c79aae53be17",
-      "url": "https://blog.naver.com/whdrn123/224454639465",
-      "kind": "blog",
-      "title": "부냥집사의 더 즐거운 IT : 네이버 블로그",
-      "site": "blog.naver.com",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
-      "dates": [
-        "2026-11-29"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-11-29T07:11:44.559Z"
     },
     {
       "id": "9aad8135820e",

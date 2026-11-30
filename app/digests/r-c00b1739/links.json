@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "room_id": "r-c00b1739",
-  "updated_at": "2026-11-29T08:51:47.593Z",
+  "updated_at": "2026-11-30T02:53:00.591Z",
   "items": [
     {
       "id": "c79aae53be17",
@@ -12,11 +12,12 @@
       "reachable": true,
       "private": false,
       "first_date": "2026-11-29",
-      "last_date": "2026-11-29",
+      "last_date": "2026-11-30",
       "dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "mention_count": 1,
+      "mention_count": 2,
       "contexts": [],
       "fetched_at": "2026-11-29T07:11:44.559Z"
     },
