@@ -4,24 +4,6 @@
   "updated_at": "2026-12-02T11:32:17.180Z",
   "items": [
     {
-      "id": "30e38a279806",
-      "url": "https://open.kakao.com/o/s84zHzIh",
-      "kind": "web",
-      "title": "2기 룰루랄라릴리 오픈 채팅방",
-      "site": "open.kakao.com",
-      "thumb": "media/r-c00b1739/link_thumbs/30e38a279806.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-12-02",
-      "last_date": "2026-12-02",
-      "dates": [
-        "2026-12-02"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-12-02T01:29:23.126Z"
-    },
-    {
       "id": "3b24dec9dd41",
       "url": "http://pf.kakao.com/_EJixlG",
       "kind": "web",
