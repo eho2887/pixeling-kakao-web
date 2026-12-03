@@ -2,17 +2,120 @@
   "schema_version": 1,
   "room_name": "(전체반) [쇼츠투벤츠] 5기 (1~5기 통합방)",
   "label": "쇼츠투벤츠 통합반",
-  "today": "2026-12-02",
+  "today": "2026-12-03",
   "missed_after_days": 2,
   "stale_after_days": 21,
   "counts": {
-    "know_how": 52,
+    "know_how": 55,
     "need": 15,
-    "missed": 148,
-    "question": 144
+    "missed": 143,
+    "question": 149
   },
   "sections": {
     "know_how": [
+      {
+        "key": "쇼핑릴스-탐색업로드-계정분리",
+        "kind": "know_how",
+        "title": "쇼핑릴스는 소재탐색용·업로드용 계정의 쿠키를 따로 쌓기",
+        "detail": "수강생 답: 쇼핑릴스 계정을 소재탐색용과 업로드용으로 나누는 방법을 설명했다. 소재탐색용은 제공받은 url로 쿠키값을 묻혀 소재를 찾고, 업로드용은 국내 계정들과 소통하며 쿠키값을 쌓는 방식이다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "info",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "쇼핑릴스",
+          "소재",
+          "계정",
+          "쿠키"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 2,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "11:49",
+            "who": "수강생",
+            "quote": "감자님 쇼핑릴스 주시는 링크는 쿠키값 소재발굴용 계정이 적용하는거죠? 영상올리는 계정에도 적용하고 영상 올려야 되나용?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "12:00",
+            "who": "수강생",
+            "quote": "쇼핑릴스 계정을 2개 추천드렸습니다 1. 소재탐색용 - 제가 드리는 url 쿠키값을 묻혀 소재찾기 2. 업로드용 - 국내 계정들과 소통하며 쿠키값쌓기"
+          }
+        ]
+      },
+      {
+        "key": "저작권-세그먼트-잘라내기",
+        "kind": "know_how",
+        "title": "수익 제한 구간을 잘라도 내용이 통하면 재공개한 경험",
+        "detail": "수강생 경험: 해당 영상을 비공개로 바꾸고 '세그먼트 잘라내기'로 처리한다고 설명했다. 문제 구간을 잘라도 내용에 지장이 없는 영상은 다시 공개해 수익창출했으며, 잘랐을 때 내용을 이해하기 어려운 영상은 비공개로 유지했다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "info",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "저작권",
+          "수익창출",
+          "영상편집"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 2,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "09:30",
+            "who": "수강생",
+            "quote": "전 그냥 해당영상 비공개로 돌리고 세그먼트 잘라내기 같은걸로 해결합니다"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "09:35",
+            "who": "수강생",
+            "quote": "아 그리고 세그먼트 잘라내고 나서도 지장 없는 영상이면 공개로 돌리면 수익창출됩니다. 제 영상은 대부분 잘라내면 이해가 안되는 것들이라 그냥 비공개로 해놔요"
+          }
+        ]
+      },
+      {
+        "key": "양봉감독실-사용법-자료",
+        "kind": "know_how",
+        "title": "양봉감독실 사용법은 PDF와 클로드 연결 대화로 안내",
+        "detail": "조교 안내: 양봉감독실 사용법은 pdf파일로 정리되어 있으며, 클로드를 연결해 대화로 풀어가는 방법을 안내했다. 기획 단계는 전날 게릴라 녹화본이 올라오면 보라고 설명했으므로, 녹화본 게시 완료는 확인되지 않았다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "info",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "양봉감독실",
+          "클로드",
+          "기획"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "17:26",
+            "who": "조교",
+            "quote": "pdf파일로 정리는되어있는데 클로드연결해서 보통 대화로 풀어가면 다 해결은가능해요!어제 게릴라 한거 올라가면 기획단계 어케 하는지 한번보세용"
+          }
+        ]
+      },
       {
         "key": "더우인-원본링크-ai검색",
         "kind": "know_how",
@@ -1964,6 +2067,98 @@
     ],
     "need": [
       {
+        "key": "다중채널-조회수영-진단",
+        "kind": "need",
+        "title": "신규·휴면 채널의 0조회수에 진단과 업로드 수 안내 필요",
+        "detail": "여러 신규 계정에서 계속 0조회수가 나온 경우와, 한 달 만에 다른 카테고리를 올린 두 채널이 모두 0조회수인 경우가 제기됐다. 하루 한 개를 유지할지 여러 개를 올릴지도 질문했다. 채널 조건별 원인과 업로드 수에 대한 구체적인 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "조회수",
+          "업로드",
+          "채널진단"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 3,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "11:39",
+            "who": "수강생",
+            "quote": "깡통계정 여러개가 계속 0이 나오는데 꾸준히 올리면 될까요"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "15:25",
+            "who": "수강생",
+            "quote": "전 수창채널에 1000벽 나와서 안올리다가 다른카테 1달만에 올렸더니 채널2개 다 0나오네요."
+          },
+          {
+            "date": "2026-12-03",
+            "time": "17:00",
+            "who": "수강생",
+            "quote": "하루에 여러개 올려봐도 괜찮나 모르겠어요 빨리 풀렸으면 좋겠는데 한개씩 올려야 하는건지..."
+          }
+        ]
+      },
+      {
+        "key": "픽셀링-기기간-작업동기화",
+        "kind": "need",
+        "title": "다른 PC의 프리셋은 확인됐으나 전체 작업 이전 안내 필요",
+        "detail": "컴퓨터를 바꿀 때 픽셀링에서 작업한 내용을 그대로 옮길 수 있는지 재문의가 나왔다. 수강생 경험: '프리셋불러오기'의 '내프리셋'은 다른 컴퓨터에서도 보이며 지침을 가져오면 된다고 설명했다. 작업 전체가 그대로 이어지는지와 구체적인 이전 순서는 확인되지 않았다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "픽셀링",
+          "동기화",
+          "프리셋",
+          "구글클라우드"
+        ],
+        "first_date": "2026-12-02",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-02",
+          "2026-12-03"
+        ],
+        "mention_count": 4,
+        "evidence": [
+          {
+            "date": "2026-12-02",
+            "time": "23:46",
+            "who": "수강생",
+            "quote": "pc에서 하던작업 이제 이어서 노트북에서도 구글클라우드이용해 동기화해서 계속 이어서 하는 방법은 어디 설명 보면 자세히 나와있는지 아시나용?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "19:21",
+            "who": "수강생",
+            "quote": "저 혹시 컴터 바꾸게되면 픽셀링 내에서 작업했던 거 그대로 옮겨갈 수 있나요?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "23:06",
+            "who": "수강생",
+            "quote": "근데 프리셋은 그냥 픽셀링에 저장되있어서 지침만 그렇게 가져와도 되요"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "23:07",
+            "who": "수강생",
+            "quote": "픽셀링보시면 프리셋불러오기에 내프리셋으로 저장된거 다른컴에서도 그대로 다 보여요"
+          }
+        ]
+      },
+      {
         "key": "미드폼-tts-감정표현",
         "kind": "need",
         "title": "외국 프로그램 미드폼용 감정 표현 TTS 추천 필요",
@@ -2030,36 +2225,6 @@
         ]
       },
       {
-        "key": "픽셀링-기기간-작업동기화",
-        "kind": "need",
-        "title": "픽셀링 PC 작업을 노트북에서 잇는 동기화 안내 필요",
-        "detail": "수강생이 PC에서 하던 픽셀링 작업을 노트북에서도 이어서 하는 방법의 상세 설명 위치를 요청했다. 구글클라우드를 이용한 동기화를 질문했으나, 지원 여부나 설정 절차에 대한 답은 없었다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "픽셀링",
-          "동기화",
-          "구글클라우드"
-        ],
-        "first_date": "2026-12-02",
-        "last_date": "2026-12-02",
-        "dates": [
-          "2026-12-02"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-12-02",
-            "time": "23:46",
-            "who": "수강생",
-            "quote": "pc에서 하던작업 이제 이어서 노트북에서도 구글클라우드이용해 동기화해서 계속 이어서 하는 방법은 어디 설명 보면 자세히 나와있는지 아시나용?"
-          }
-        ]
-      },
-      {
         "key": "픽셀링-스튜디오-재생불가",
         "kind": "need",
         "title": "픽셀링 스튜디오 미리보기 재생 복구 안내 필요",
@@ -2086,36 +2251,6 @@
             "time": "10:16",
             "who": "수강생",
             "quote": "픽셀링 스튜디오 안에서 재생 안되는 거 수정부탁드려요 저는 픽셀링 스튜디오 사용빈도가 높은데 재생이 안되어서 중간 확인이 안되니 사용을 못하고 있습니다."
-          }
-        ]
-      },
-      {
-        "key": "픽셀링-storage-missing",
-        "kind": "need",
-        "title": "픽셀링 storage_missing 오류의 복구 안내 필요",
-        "detail": "수강생이 휴지통에 넣었다가 복원한 뒤 storage_missing 오류가 발생했다고 보고했다. 저장 위치 문제인지 묻는 수강생 메시지는 있었지만, 원인 확정이나 복구 방법은 나오지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "픽셀링",
-          "저장오류",
-          "복구"
-        ],
-        "first_date": "2026-12-01",
-        "last_date": "2026-12-01",
-        "dates": [
-          "2026-12-01"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-12-01",
-            "time": "09:01",
-            "who": "수강생",
-            "quote": "실패 단계: 확인하지 못함 오류 코드: storage_missing 상세 원인: 이 오류에서 추가 원인 정보를 확인하지 못했어요."
           }
         ]
       },
@@ -2578,6 +2713,78 @@
     ],
     "missed": [
       {
+        "key": "전날특강-녹화본-게시",
+        "kind": "need",
+        "title": "전날 양봉 게릴라 특강 녹화본 게시 시점 안내 필요",
+        "detail": "전날 진행된 다른 강의는 올라왔지만 양봉 게릴라 특강은 보이지 않는다며 게시 시점을 물었다. 오늘 대화에는 해당 녹화본의 게시 완료나 시점에 대한 답이 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "게릴라특강",
+          "녹화본",
+          "특강",
+          "자료"
+        ],
+        "first_date": "2026-11-30",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-11-30",
+          "2026-12-03"
+        ],
+        "mention_count": 2,
+        "evidence": [
+          {
+            "date": "2026-11-30",
+            "time": "15:03",
+            "who": "수강생",
+            "quote": "감자쌤 어제 게릴라강의 영상은 언제 올려주시나요?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "21:15",
+            "who": "수강생",
+            "quote": "혹시.. 양봉여리샘 어제 게릴라 특강 카페에 언제 올라오는지 알 수 있을까요? 어제 진행된 다른강의는 올라왔는데, 양봉여리샘 강의는 아직 안올라온것으로 보여서요"
+          }
+        ],
+        "origin": "overdue",
+        "days_open": 3
+      },
+      {
+        "key": "사연채널-수창거절-재문의",
+        "kind": "missed",
+        "title": "2달 운영한 사연 채널의 수창 거절 질문이 재문의까지 미답",
+        "detail": "수강생이 앞서 질문했다며 사연 채널도 수익창출 거절 가능성이 높은지 다시 물었다. 재문의에도 판단 기준이나 답이 없었으며, 사연 채널에 적용할 공식 설명이 필요한 상태다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "사연채널",
+          "수익화",
+          "재문의"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "23:14",
+            "who": "수강생",
+            "quote": "아까 질문 드렸는데.. 못보셔서요 다시한번 여쭤봅니당;; 사연으로 2달째 공들이고 있는데.. 사연도 수창 거절될 가능성 높나요?"
+          }
+        ],
+        "origin": "missed",
+        "days_open": 0
+      },
+      {
         "key": "픽셀링-업로드-클릭불가",
         "kind": "need",
         "title": "픽셀링 업로드 불가·응답 대기 증상 진단 필요",
@@ -2627,7 +2834,71 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
+      },
+      {
+        "key": "애드센스-동시신청-기존계정표시",
+        "kind": "question",
+        "title": "A채널 애드센스 진행 중 B채널에 기존 계정 메시지 표시",
+        "detail": "최초 애드센스 신청자가 A 채널의 2단계가 '진행 중'인 상태에서 B 채널도 신규 신청하려 했다. 활성화된 애드센스가 없는데도 이미 있다는 듯한 메시지가 표시되는 상황을 물었으며, 답은 나오지 않았다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 5,
+        "tags": [
+          "애드센스",
+          "신규신청",
+          "다중채널"
+        ],
+        "first_date": "2026-12-01",
+        "last_date": "2026-12-01",
+        "dates": [
+          "2026-12-01"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-01",
+            "time": "23:10",
+            "who": "수강생",
+            "quote": "현재 A 채널에서 애드센스 2단계 '진행 중' 단계인데, B 채널도 에드센스 신규로 2단계 신청하려 들어가니 아래처럼 애드센스가 이미 있다는 듯한 메세지가 나옵니다."
+          }
+        ],
+        "origin": "overdue",
+        "days_open": 2
+      },
+      {
+        "key": "애드센스-사업자등록-청년감면",
+        "kind": "question",
+        "title": "청년세액 감면과 애드센스 사업자 등록의 관계 확인 필요",
+        "detail": "업종코드 921505로 사업자를 낸 청년세액 감면 대상자가 애드센스에도 해당 사업자를 등록해야 혜택을 받는지 질문했다. 대화에는 등록 필요 여부나 적용 조건에 대한 답이 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 5,
+        "tags": [
+          "애드센스",
+          "사업자",
+          "청년세액감면"
+        ],
+        "first_date": "2026-12-01",
+        "last_date": "2026-12-01",
+        "dates": [
+          "2026-12-01"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-01",
+            "time": "23:30",
+            "who": "수강생",
+            "quote": "921505 사업자 내신분들 중 청년세액 감면 해당하시는분들은 에드센스에 등록할 때 921505 사업자 등록해야지 혜택을 받을 수 있는건가요??"
+          }
+        ],
+        "origin": "overdue",
+        "days_open": 2
       },
       {
         "key": "챌린지-완주인증-제출경로",
@@ -2659,7 +2930,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 1
+        "days_open": 2
       },
       {
         "key": "쇼핑-쿠팡제휴사-미표시",
@@ -2696,6 +2967,102 @@
             "time": "11:00",
             "who": "수강생",
             "quote": "쇼핑제휴 가입도 하고 다른 제휴사는 다 뜨는데 기다리면 뜨겠지 하고 기다렸는데도 한달째 안뜨네여ㅠ 제품 검색해도 쿠팡만 안나오네유ㅠ"
+          }
+        ],
+        "origin": "overdue",
+        "days_open": 3
+      },
+      {
+        "key": "구독자인증-이벤트-기준",
+        "kind": "question",
+        "title": "5기 구독자 인증 이벤트의 인원 기준 확인 필요",
+        "detail": "5기 구독자 인증 이벤트에 1000명·5000명 인증은 없고 10만 인증만 있는지 질문했다. 대화에는 해당 기준을 확인해 주는 답이 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "구독자인증",
+          "이벤트",
+          "5기"
+        ],
+        "first_date": "2026-12-01",
+        "last_date": "2026-12-01",
+        "dates": [
+          "2026-12-01"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-01",
+            "time": "13:59",
+            "who": "수강생",
+            "quote": "5기는 구독자인증 이벤트경우 1000명,5000명 인증은 없고 10만 인증만 있는걸까요?"
+          }
+        ],
+        "origin": "overdue",
+        "days_open": 2
+      },
+      {
+        "key": "스레드-댓글-조회수",
+        "kind": "question",
+        "title": "스레드에서 특정 댓글의 조회수가 오르는 조건 문의",
+        "detail": "수강생은 유독 댓글 하나의 조회수가 올라가는 상황에서 댓글 조회수가 언제 증가하는지 물었다. 대화에는 집계 조건에 대한 답이 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "스레드",
+          "댓글",
+          "조회수"
+        ],
+        "first_date": "2026-12-01",
+        "last_date": "2026-12-01",
+        "dates": [
+          "2026-12-01"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-01",
+            "time": "18:55",
+            "who": "수강생",
+            "quote": "유독 댓글 하나가 조회수를 높이는데요 댓글 조회수믄 어떨 때 올라가나요? 스레드는 처음이라 여쭤봅니다"
+          }
+        ],
+        "origin": "overdue",
+        "days_open": 2
+      },
+      {
+        "key": "픽셀링-storage-missing",
+        "kind": "need",
+        "title": "픽셀링 storage_missing 오류의 복구 안내 필요",
+        "detail": "수강생이 휴지통에 넣었다가 복원한 뒤 storage_missing 오류가 발생했다고 보고했다. 저장 위치 문제인지 묻는 수강생 메시지는 있었지만, 원인 확정이나 복구 방법은 나오지 않았다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "픽셀링",
+          "저장오류",
+          "복구"
+        ],
+        "first_date": "2026-12-01",
+        "last_date": "2026-12-01",
+        "dates": [
+          "2026-12-01"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-01",
+            "time": "09:01",
+            "who": "수강생",
+            "quote": "실패 단계: 확인하지 못함 오류 코드: storage_missing 상세 원인: 이 오류에서 추가 원인 정보를 확인하지 못했어요."
           }
         ],
         "origin": "overdue",
@@ -2743,7 +3110,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 2
+        "days_open": 3
       },
       {
         "key": "역사채널-수창정지-항소",
@@ -2776,7 +3143,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 2
+        "days_open": 3
       },
       {
         "key": "재사용항소-기존영상-삭제범위",
@@ -2814,39 +3181,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 2
-      },
-      {
-        "key": "전날특강-녹화본-게시",
-        "kind": "need",
-        "title": "전날 게릴라특강 녹화본 게시 시점 안내 필요",
-        "detail": "13:01에 전날 강의 영상이 올라오는지 물었고, 15:03에 다른 수강생도 전날 게릴라강의 게시 시점을 물었다. 오늘 대화에는 게시 완료나 게시 시점에 대한 답이 없었다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 4,
-        "tags": [
-          "특강",
-          "녹화본",
-          "자료"
-        ],
-        "first_date": "2026-11-30",
-        "last_date": "2026-11-30",
-        "dates": [
-          "2026-11-30"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-11-30",
-            "time": "15:03",
-            "who": "수강생",
-            "quote": "감자쌤 어제 게릴라강의 영상은 언제 올려주시나요?"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 2
+        "days_open": 3
       },
       {
         "key": "쇼핑릴스-게시간격-하루수량",
@@ -2877,7 +3212,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 2
+        "days_open": 3
       },
       {
         "key": "수창인증-동영상-활동기록",
@@ -2909,7 +3244,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 2
+        "days_open": 3
       },
       {
         "key": "애드센스-최초신청-실정보",
@@ -2947,7 +3282,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 3
+        "days_open": 4
       },
       {
         "key": "쇼핑스티커-위치지정-미표시",
@@ -2985,7 +3320,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 3
+        "days_open": 4
       },
       {
         "key": "쇼핑쇼츠-전자책-메일미수신",
@@ -3017,7 +3352,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 3
+        "days_open": 4
       },
       {
         "key": "인스타-육성프로젝트-피드종류",
@@ -3049,7 +3384,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 3
+        "days_open": 4
       },
       {
         "key": "쿠팡파트너스-상품-검색불가",
@@ -3087,7 +3422,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 3
+        "days_open": 4
       },
       {
         "key": "타입캐스트-무료버전-상업사용",
@@ -3119,7 +3454,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 3
+        "days_open": 4
       },
       {
         "key": "예능편집-비공개-시점",
@@ -3151,7 +3486,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 4
+        "days_open": 5
       },
       {
         "key": "전자책-기존강의-차이",
@@ -3196,7 +3531,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 4
+        "days_open": 5
       },
       {
         "key": "ai드라마-강의-업데이트",
@@ -3228,7 +3563,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 4
+        "days_open": 5
       },
       {
         "key": "otp-분실-복구문의",
@@ -3260,7 +3595,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 4
+        "days_open": 5
       },
       {
         "key": "전자책-핵심정리노트-오류",
@@ -3292,7 +3627,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 4
+        "days_open": 5
       },
       {
         "key": "픽셀링-무료이용권-지급경로",
@@ -3331,7 +3666,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 4
+        "days_open": 5
       },
       {
         "key": "모바일-다중계정-얼굴인증",
@@ -3363,7 +3698,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "야담-수익화거절-항소방법",
@@ -3395,7 +3730,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "재사용-항소거절-수익금",
@@ -3428,7 +3763,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "중복콘텐츠-항소-방법",
@@ -3460,7 +3795,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "강의-녹화본-게시정정",
@@ -3521,7 +3856,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 12
+        "days_open": 13
       },
       {
         "key": "게릴라-특강-녹화본",
@@ -3566,7 +3901,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "제미나이-api-전환안내",
@@ -3611,7 +3946,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "챌린지-카페기록-누락",
@@ -3643,7 +3978,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "뉴픽셀링-원클릭-영상추출기",
@@ -3682,7 +4017,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 12
+        "days_open": 13
       },
       {
         "key": "md파일-개선본-게릴라요약",
@@ -3727,7 +4062,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "반포프로그램-야담-기능차이",
@@ -3759,7 +4094,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "애드센스-인증번호-확인",
@@ -3791,7 +4126,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "채널보관함-카테고리-분류",
@@ -3823,7 +4158,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 5
+        "days_open": 6
       },
       {
         "key": "애드센스-송금표시-미입금",
@@ -3855,7 +4190,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "재사용-항소실패-업로드핀",
@@ -3894,7 +4229,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "채널연락처-동일메일-정지영향",
@@ -3926,7 +4261,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "야담프로그램-검은화면-기계음",
@@ -3965,7 +4300,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "디하북스-프로그램-다운로드불가",
@@ -4003,7 +4338,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "롱폼-저조회수-다른채널재업로드",
@@ -4035,7 +4370,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "픽셀링-이용권한-결제불가",
@@ -4067,7 +4402,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 6
+        "days_open": 7
       },
       {
         "key": "gpt-우회결제-계정비활성화",
@@ -4099,7 +4434,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 7
+        "days_open": 8
       },
       {
         "key": "픽셀링-로그인-지원대기",
@@ -4146,7 +4481,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "픽셀링-결제수단-변경",
@@ -4204,7 +4539,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "결제자료-메일-미수신",
@@ -4236,7 +4571,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "예약영상-저작권-메일",
@@ -4267,7 +4602,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "재사용-항소영상-강의",
@@ -4299,7 +4634,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "부업특강-일정-확인",
@@ -4330,7 +4665,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "멀티유즈-실습-강의",
@@ -4362,7 +4697,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "반포쇼츠가즈아-자막-행간",
@@ -4394,7 +4729,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 8
+        "days_open": 9
       },
       {
         "key": "상담지연-피해-접수",
@@ -4438,7 +4773,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "수창-3차인증-사전진행",
@@ -4482,7 +4817,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "시니어롱폼-거절-영상유지",
@@ -4514,7 +4849,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "클로드-실습-초기설정",
@@ -4558,7 +4893,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "코덱스-재항소-활용방법",
@@ -4602,7 +4937,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "프로그램-무음-사용강의",
@@ -4634,7 +4969,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 9
+        "days_open": 10
       },
       {
         "key": "게릴라-강의-진행시간",
@@ -4665,7 +5000,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 10
+        "days_open": 11
       },
       {
         "key": "브루-프레임-저장",
@@ -4696,7 +5031,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 10
+        "days_open": 11
       },
       {
         "key": "동일애드센스-수창박탈-영향",
@@ -4736,7 +5071,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 12
+        "days_open": 13
       },
       {
         "key": "수익창출-거절-이의신청",
@@ -4781,7 +5116,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "픽셀링-유튜브-직접업로드",
@@ -4843,7 +5178,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "4강-수업자료-제공",
@@ -4874,7 +5209,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "구글프로필-재로그인-이상",
@@ -4906,7 +5241,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "리틀리-구매파일-재발송",
@@ -4938,7 +5273,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "새채널-고급기능-인증불가",
@@ -4970,7 +5305,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "쇼핑제품-식별-대체도구",
@@ -5002,7 +5337,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "수익창출-이후-노출감소",
@@ -5034,7 +5369,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "유통자동화-주인공-인식",
@@ -5066,7 +5401,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "프로그램-세로형-업데이트",
@@ -5098,7 +5433,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 11
+        "days_open": 12
       },
       {
         "key": "쇼츠프로그램-결제후-승인",
@@ -5144,7 +5479,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "프로그램-다른pc-이전",
@@ -5209,7 +5544,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 27
+        "days_open": 28
       },
       {
         "key": "깡통계정-배정-미수령",
@@ -5241,7 +5576,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 12
+        "days_open": 13
       },
       {
         "key": "아스트라-모델변경-품질",
@@ -5273,7 +5608,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 12
+        "days_open": 13
       },
       {
         "key": "ai쇼츠-불쾌감-재신청",
@@ -5305,7 +5640,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "동일애드센스-번역영상-중복",
@@ -5338,7 +5673,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "애드센스-연결심사-지연",
@@ -5376,7 +5711,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "야담-직촬-수창신청",
@@ -5421,7 +5756,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "크롬분리-수창계정-위험",
@@ -5453,7 +5788,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "조교-프로그램-사용승인",
@@ -5506,7 +5841,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "업로드-채널로그인-앱차단",
@@ -5546,7 +5881,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "채널영상-분석-시연녹화",
@@ -5599,7 +5934,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "개인브이로그-소재사용-범위",
@@ -5631,7 +5966,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "깡계-복구번호-이단계인증",
@@ -5664,7 +5999,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "아스트라-유튜브-다운로드오류",
@@ -5702,7 +6037,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "인물표정-동작-프롬프트자료",
@@ -5734,7 +6069,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "캡컷-자유자르기-비율고정",
@@ -5766,7 +6101,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "편집기-원본누락-미디어연결",
@@ -5798,7 +6133,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "프로그램-다중서비스-연결오류",
@@ -5830,7 +6165,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 13
+        "days_open": 14
       },
       {
         "key": "음원제한-표시수익-지급",
@@ -5862,7 +6197,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "재사용-재신청-비활성",
@@ -5894,7 +6229,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "픽셀링-프리셋-불러오기",
@@ -5938,7 +6273,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "예약업로드-게시기능-오류",
@@ -5978,7 +6313,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "브랜드계정-중급인증-횟수",
@@ -6010,7 +6345,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "병렬편집-pc-견적",
@@ -6054,7 +6389,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "쇼츠-상승중-추가업로드",
@@ -6092,7 +6427,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "쇼츠-시청지역-인도네시아",
@@ -6124,7 +6459,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 14
+        "days_open": 15
       },
       {
         "key": "쇼핑태그-본인구매-수익",
@@ -6161,7 +6496,7 @@
           }
         ],
         "origin": "missed",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "애드센스-채널삭제-지급명의",
@@ -6193,7 +6528,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "수익창출-당일-광고설정",
@@ -6224,7 +6559,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "롱폼-지인검색-시청반응",
@@ -6262,7 +6597,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "브루-그록음성-tts중복",
@@ -6294,7 +6629,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "성과인증-오픈톡-재초대",
@@ -6326,7 +6661,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "유튜브-쇼츠-광고단계-예약막힘",
@@ -6358,7 +6693,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "쿠팡파트너스-사업자유형-재가입",
@@ -6390,7 +6725,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "픽셀링-스튜디오-재생싱크",
@@ -6422,7 +6757,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "픽셀링-연결채널-목록누락",
@@ -6460,7 +6795,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 15
+        "days_open": 16
       },
       {
         "key": "픽셀링-모바일-강의업데이트",
@@ -6506,7 +6841,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 19
+        "days_open": 20
       },
       {
         "key": "autodl-여권-실명인증",
@@ -6538,7 +6873,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "인스타-검색탭-지표표시",
@@ -6571,7 +6906,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "전자책-업데이트-메일회신",
@@ -6603,7 +6938,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "팬튜브-조회수-급락회복",
@@ -6635,7 +6970,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "프로그램-젠스파크-그록연동",
@@ -6668,7 +7003,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 16
+        "days_open": 17
       },
       {
         "key": "쇼핑태그-수익-미집계",
@@ -6699,7 +7034,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "픽셀링-데이터-보관구조",
@@ -6759,7 +7094,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 26
+        "days_open": 27
       },
       {
         "key": "전자책-구매처별-문의경로",
@@ -6820,7 +7155,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 22
+        "days_open": 23
       },
       {
         "key": "고급인증-qr-휴대폰",
@@ -6864,7 +7199,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "정규강의-자료-수강순서",
@@ -6903,7 +7238,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "챗gpt-작동불가-프리셋",
@@ -6947,7 +7282,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "롱폼프로그램-업데이트-지연",
@@ -6979,7 +7314,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "아스트라-특강-수강경로",
@@ -7011,7 +7346,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "전자책-업데이트-반영시점",
@@ -7054,7 +7389,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "전자책-출력-방법",
@@ -7085,7 +7420,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 17
+        "days_open": 18
       },
       {
         "key": "재사용-항소-프롬프트",
@@ -7137,7 +7472,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 21
+        "days_open": 22
       },
       {
         "key": "관련정지-애드센스-미지급",
@@ -7169,7 +7504,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "반포앱-맥-다운로드지연",
@@ -7224,7 +7559,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 20
+        "days_open": 21
       },
       {
         "key": "그록-imagine-메뉴누락",
@@ -7268,7 +7603,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "야담-실습-효과음파일",
@@ -7307,7 +7642,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "깡통계정-패스키-공기계",
@@ -7345,7 +7680,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "반포앱-맥-그래도열기",
@@ -7377,7 +7712,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "쇼츠-영상질감-효과",
@@ -7409,7 +7744,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "인스타-릴스-연속업로드-급락",
@@ -7442,7 +7777,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "인스타-해외쇼핑-검색키워드",
@@ -7480,7 +7815,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "픽셀링-반복종료-점검",
@@ -7512,7 +7847,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 18
+        "days_open": 19
       },
       {
         "key": "인스타-당근-수익사례",
@@ -7545,7 +7880,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 19
+        "days_open": 20
       },
       {
         "key": "클로드-주간한도-소진속도",
@@ -7577,7 +7912,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 19
+        "days_open": 20
       },
       {
         "key": "픽셀링-엔진2-캡컷연동",
@@ -7610,7 +7945,7 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 19
+        "days_open": 20
       },
       {
         "key": "픽셀링-편집자-gpt공유",
@@ -7643,13 +7978,101 @@
           }
         ],
         "origin": "overdue",
-        "days_open": 19
+        "days_open": 20
+      }
+    ],
+    "question": [
+      {
+        "key": "쇼츠음악-러시아벨라루스-차단",
+        "kind": "question",
+        "title": "유튜브에서 추가한 음악도 러시아·벨라루스 차단 표시 가능",
+        "detail": "휴대폰으로 쇼츠를 올리며 유튜브에서 'Kings & Queens'를 추가했는데 러시아·벨라루스 차단이 표시됐다는 질문이다. 수강생 답: 유튜브에서 넣어도 음악에 따라 해당 국가 차단이 표시된다고 설명했다. 수강생 경험: 질문자는 이후에도 조회수가 잘 나온다고 보고했으며, 이를 전체 영상의 노출 영향으로 일반화할 근거는 없다.",
+        "answer": "수강생 답: 유튜브에서 추가한 음악도 곡에 따라 해당 국가 차단이 표시된다. 질문한 수강생은 차단 표시가 있는 해당 영상에서도 조회수가 잘 나왔다고 보고했다.",
+        "answered_date": "2026-12-03",
+        "status": "answered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "쇼츠",
+          "음악",
+          "저작권",
+          "국가차단"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 3,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "21:17",
+            "who": "수강생",
+            "quote": "저 쇼츠 핸드폰으로 올리면서 배경음악 유튜브껄로 올릴때 추가해서 올렸거든요. 근데 잠재적제한사항이라고 러시아,벨라루스 차단인데. 영상 만들때 미리 넣은게 아닌데도 저런게 뜨나요??"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "22:07",
+            "who": "수강생",
+            "quote": "유튜브에서 넣어도 음악에 따라 저 나라들 차단 떠요"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "22:28",
+            "who": "수강생",
+            "quote": "아까 음악 떄매 러시아 벨라루스 차단이라도 조회수가 잘 나오네요 역시 영향없는게 맞네영"
+          }
+        ]
       },
       {
-        "key": "애드센스-가족명의-세금정보",
+        "key": "수창신청-쇼츠-심사기준",
         "kind": "question",
-        "title": "가족 명의 애드센스의 신분증과 지급계좌 기준 확인 필요",
-        "detail": "수강생은 가족 명의 애드센스에 자기 통장을 지급계좌로 등록할 때 계정주인 신분증으로 인증하면 되는지, 운전면허증을 쓸 수 있는지 물었다. 수강생 경험: 한 수강생은 가족 명의 계정에 처음부터 자기 통장을 등록했고, 미국 세금정보는 계정주인 정보를 입력했다고 답했다. 질문한 수강생은 인증을 시도하겠다고 했으며 신분증 인정 여부와 인증 결과는 확인되지 않았다.",
+        "title": "롱폼으로 시간 충족 후 올릴 쇼츠의 종류·개수·조회수 문의",
+        "detail": "여러 수강생이 롱폼으로 시청시간을 채운 뒤 수익창출 신청 전에 올릴 쇼츠의 기준을 물었다. 시니어썰쇼츠도 가능한지에는 수강생이 안 된다고 답했지만, 필요한 개수와 조회수 기준에 대한 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "수익화",
+          "쇼츠",
+          "야담",
+          "심사"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 3,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "17:27",
+            "who": "수강생",
+            "quote": "반포님 롱폼 시청시간 채운거 있으면 쇼츠는 그럼 조회수많이 안나와도 되나요?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "18:51",
+            "who": "수강생",
+            "quote": "반포쌤이 야담으로 시청시간채운후에 쇼츠 올리고 수창신청하라고 하셨는데 혹시 그 쇼츠가 반포쇼츠로 만든 시니어썰쇼츠도 괜찮을지요?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "18:53",
+            "who": "수강생",
+            "quote": "근데 롱폼 시청시간 채우고 쇼츠 몇개정도 올려야 안전한가요?"
+          }
+        ]
+      },
+      {
+        "key": "관련채널-애드센스-폐기여부",
+        "kind": "question",
+        "title": "관련채널로 승인 거절된 애드센스의 유지·폐기 기준 문의",
+        "detail": "관련채널 사유로 수익창출 승인이 거절된 수강생이 애드센스를 채널별로 분리하는지, 관련된 애드센스를 폐기하는지 물었다. 수강생 답으로 기존에 '3채널 1에센' 정도였고 분산하려 한다는 설명은 있었지만, 해당 애드센스의 유지·폐기 여부는 명시되지 않았다.",
         "answer": "",
         "answered_date": "",
         "status": "unanswered",
@@ -7657,454 +8080,220 @@
         "importance": 5,
         "tags": [
           "애드센스",
-          "신분증",
-          "세금정보",
-          "지급계좌"
+          "관련채널",
+          "수익화"
         ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
         "dates": [
-          "2026-11-12"
+          "2026-12-03"
         ],
-        "mention_count": 3,
+        "mention_count": 2,
         "evidence": [
           {
-            "date": "2026-11-12",
-            "time": "00:06",
+            "date": "2026-12-03",
+            "time": "11:13",
             "who": "수강생",
-            "quote": "가족명의 애드센스인데, 그 사람꺼로 인증하면 되나요? 수익금 지급 통장은 제 계좌로 등록할거라서요. 이부분이 헷갈리네요."
+            "quote": "네.. 그럼 혹시 애드센스도 각각 다 분리해서 하시나요? 아무래도 애드센스 문제일 것 같다는 생각도 들어서요."
           },
           {
-            "date": "2026-11-12",
-            "time": "00:18",
+            "date": "2026-12-03",
+            "time": "11:33",
             "who": "수강생",
-            "quote": "업데이트요? 전 처음부터 제 통장으로 했죠. 계정주인은 가족이구요"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "00:20",
-            "who": "수강생",
-            "quote": "통장은 텐배그님 계좌를 등록하셨고, 미국세금정보는 애드센스 계정주인의 정보를 입력하신거에요?"
+            "quote": "저 제가 헛갈려서 그러는데 부프님은 관련맞은 애센도 아까 그냥 쓴다고 하신것 같은데 맞나요? 아니면 폐기하시나요?"
           }
-        ],
-        "origin": "overdue",
-        "days_open": 20
+        ]
       },
       {
-        "key": "제삼자-저작권신고-대응",
+        "key": "수창검토중-비공개영상-삭제",
         "kind": "question",
-        "title": "원작자가 아닌 쇼츠 게시자의 저작권 신고 대응 문의",
-        "detail": "수강생은 원작자가 따로 있고, 자신과 비슷한 쇼츠를 올린 게시자가 자기 영상을 신고했다고 설명했다. 저작권일치동영상에 표시됐을 가능성은 수강생의 추정이며, 신고에 어떻게 대응할지 물었다.",
+        "title": "수익창출 신청 2단계 진행 중 비공개 영상을 삭제해도 되나",
+        "detail": "수익창출 신청 후 2단계에서 며칠째 진행 중인 수강생이 비공개 영상의 삭제 가능 여부를 물었다. 신청 전에 삭제하지 않은 상태에서 검토 중 삭제해도 되는지에 대한 답은 없었다.",
         "answer": "",
         "answered_date": "",
         "status": "unanswered",
         "archived": false,
         "importance": 5,
         "tags": [
-          "저작권",
-          "신고",
-          "쇼츠"
+          "수익화",
+          "심사",
+          "영상삭제"
         ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
         "dates": [
-          "2026-11-12"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-11-12",
-            "time": "19:24",
-            "who": "수강생",
-            "quote": "원작자는 따로있고, 원작자아닌사람이 쇼츠만들어서 올린게 제꺼랑 비슷해서 저작권일치동영상에 떳는지 제 영상을 신고했는데 , 어떻게 하면되는지 아시는분 있으신가요?"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 20
-      },
-      {
-        "key": "픽셀링-저장위치-이동정체",
-        "kind": "need",
-        "title": "픽셀링 외장 SSD 이전 오류, 크롬 원격 확인 대기",
-        "detail": "수강생이 C 드라이브 용량 때문에 픽셀링 데이터를 외장 SSD로 옮기려 했으나 오류가 계속돼 확인을 요청했다. 13:11에 구글 크롬 원격 데스크톱 준비 여부를 물으며 원격 확인을 예고했다. 원격 확인 결과와 이전 절차는 공유되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 4,
-        "tags": [
-          "픽셀링",
-          "외장 SSD",
-          "원격지원",
-          "저장공간",
-          "저장소",
-          "저장위치"
-        ],
-        "first_date": "2026-10-23",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-10-23",
-          "2026-10-31",
-          "2026-11-02",
-          "2026-11-05",
-          "2026-11-06",
-          "2026-11-10",
-          "2026-11-11",
-          "2026-11-12"
-        ],
-        "mention_count": 16,
-        "evidence": [
-          {
-            "date": "2026-11-11",
-            "time": "13:36",
-            "who": "수강생",
-            "quote": "현 상황 : C(픽셀링 설치)+D(픽셀링 데이타) 문제점 : 저장공간 옮기는데 에러 발생"
-          },
-          {
-            "date": "2026-11-11",
-            "time": "13:36",
-            "who": "수강생",
-            "quote": "문의3) 픽셀링 데이타(D드라이브) 외장하드/구글드라이브로 옮기는 방법 또는 옮기지 않고 추가 저장공간 사용하는 방법"
-          },
-          {
-            "date": "2026-11-11",
-            "time": "15:09",
-            "who": "수강생",
-            "quote": "- 픽셀링 데이타 외장하드/구글드라이브로 옮기는 방법 또는 옮기지 않고 추가 저장공간 사용하는 방법"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "13:10",
-            "who": "수강생",
-            "quote": "C 드라이브 용량 때문에 외장 SSD 이동하려는데 아직 오류가 나는 것 같습니다 바쁘시겠지만 시간되실 때 확인 부탁드립니다"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "13:11",
-            "who": "수강생",
-            "quote": "원격으로 확인해보겠습니다 구글 크롬 원격 데스크톱 준비가 되셨을까요?"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 40
-      },
-      {
-        "key": "야담-지침서-빈파일",
-        "kind": "need",
-        "title": "야담 지침서 압축파일이 비어 보여 71KB 파일 확인 필요",
-        "detail": "11월에 들어온 수강생이 야담 지침서 압축파일에 내용이 보이지 않는다고 했다. 수강생 답: 23:51에 반디집으로 압축을 풀어 보라고 안내했다. 질문자는 시도하겠다고 한 뒤 23:52에 파일 크기가 71KB라며 내용이 없는 것 아니냐고 다시 물었고, 정상 파일 여부나 압축 해제 결과는 확인되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 4,
-        "tags": [
-          "야담",
-          "지침서",
-          "압축파일",
-          "반디집",
-          "압축 해제",
-          "다운로드"
-        ],
-        "first_date": "2026-11-09",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-09",
-          "2026-11-10",
-          "2026-11-12"
-        ],
-        "mention_count": 4,
-        "evidence": [
-          {
-            "date": "2026-11-09",
-            "time": "22:53",
-            "who": "수강생",
-            "quote": "야담 지침서 다운받았는데 비어있는 파일이라고 떠서요 혹시 도움 받을 수 있을까요?"
-          },
-          {
-            "date": "2026-11-10",
-            "time": "20:21",
-            "who": "수강생",
-            "quote": "2주차 강의를 듣고 있는데요, 조교님께서 올려주신 야담 지침서 파일이 공지방에서는 만료됐다고 나오고, 카페 자료실에서는 빈 파일로 열려서요 😢"
-          },
-          {
-            "date": "2026-11-10",
-            "time": "21:25",
-            "who": "수강생",
-            "quote": "이거 아스트라한테 압축풀어달라고 해보세요. 윈도우에서 그냥 풀면 안보이더라구요. 알집인가?? 그걸로 해야한다던데 전 아스트라가 해줬어요"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "23:51",
-            "who": "수강생",
-            "quote": "저는 11월에 들어온 수강생인데요. 야담지침파일을 다운받으려고 들어갔는데, 압축파일에 내용이 없어요ㅠ"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 23
-      },
-      {
-        "key": "픽셀링-pc간-연동",
-        "kind": "need",
-        "title": "다른 PC에서 픽셀링 프리셋·대화를 쓰는 법 안내 필요",
-        "detail": "1강부터 따라가는 중도 합류 수강생이 다른 PC에 로그인할 때 프리셋과 대화가 자동으로 연동되는지, 픽셀링 강의에 설명이 나오는지 물었다. 강사 답: 12:32에 당일 오후 설명을 예고했다. 16:11에는 다른 수강생이 PC 한 대에서만 사용할 수 있는지 물었으며, 대화에서 실제 설명은 확인되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 4,
-        "tags": [
-          "픽셀링",
-          "프리셋",
-          "대화",
-          "PC",
-          "채팅",
-          "PC 연동"
-        ],
-        "first_date": "2026-11-10",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-10",
-          "2026-11-12"
-        ],
-        "mention_count": 3,
-        "evidence": [
-          {
-            "date": "2026-11-10",
-            "time": "13:09",
-            "who": "수강생",
-            "quote": "픽셀링 프리셋 저장한 것은 다른 컴퓨터에서 열어도 연동이 안되나요?"
-          },
-          {
-            "date": "2026-11-10",
-            "time": "21:04",
-            "who": "수강생",
-            "quote": "픽셀링을 다른 컴퓨터에서 로그인했더니 프리셋도 연동이 안되고 채팅도 연동이 안되는데 원래 이런건가요?"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "12:31",
-            "who": "수강생",
-            "quote": "픽셀링 프리셋이나 대화등은 다른 컴퓨터로 로그인 할시에는 자동으로 연동이 안되는거죠? 픽셀링 강의보면 나올까요?"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 22
-      },
-      {
-        "key": "아스트라-크레딧-플랜선택",
-        "kind": "question",
-        "title": "아스트라 200 소진 후 500 전환과 5,000 크레딧 충전 비교 요청",
-        "detail": "아스트라 200 플랜을 쓰던 수강생이 크레딧을 소진한 뒤 500 플랜으로 올릴지, 5,000 크레딧을 충전할지 물었다. 크레딧 충전이 비효율적이라고 들었다는 수강생 댓글은 있었으나 두 선택지를 비교할 수치나 조건은 제시되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "아스트라",
-          "크레딧",
-          "요금제"
-        ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-12"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-11-12",
-            "time": "18:19",
-            "who": "수강생",
-            "quote": "아스트라 200 사용 중인데, 크레딧을 다 사용했는데요. 플랜을 500으로 업그레이드 하는게 좋을지, 아니면 5,000 크레딧을 충전을 하는게 좋을지요?"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 20
-      },
-      {
-        "key": "양봉감독실-로그인-재가입",
-        "kind": "need",
-        "title": "양봉감독실 로그인 오류로 재가입한 수강생 승인 확인 필요",
-        "detail": "수강생은 양봉감독실 아이디와 비밀번호를 정확히 입력했는데 로그인이 되지 않는다고 했다. 조교 안내: 18:10에 재가입하면 승인하겠다고 했다. 수강생은 18:51에 재가입을 알렸으며 승인 완료나 로그인 복구는 확인되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "양봉감독실",
-          "로그인",
-          "가입승인"
-        ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-12"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-11-12",
-            "time": "18:06",
-            "who": "수강생",
-            "quote": "양봉감독실 아이디.비번 정확히 입력했는데 로그인이 안됩니다"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 20
-      },
-      {
-        "key": "위챗페이-여권만료-대체결제",
-        "kind": "question",
-        "title": "여권 만료 시 위챗페이 인증과 알리페이 대체 결제 문의",
-        "detail": "수강생은 여권이 만료된 상태에서 위챗페이 충전용 본인인증에 다른 신분증을 쓸 수 있는지, 위챗페이로만 결제해야 하는지 물었다. 조교 답: 알리페이 결제가 가능하면 사용해도 된다고 안내했고, 이어 기억이 나지 않는다고 했다. 다른 신분증의 인증 가능 여부와 해당 결제에서 알리페이를 지원하는지는 확인되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "위챗페이",
-          "알리페이",
-          "본인인증",
-          "결제"
-        ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-12"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-11-12",
-            "time": "13:06",
-            "who": "수강생",
-            "quote": "위쳇페이 충전해서 결제진행하려고 하는데 본인인증 여권으로 밖에 안되나요?? 여권 만료된거 갱신을 못했는데,,"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 20
-      },
-      {
-        "key": "유튜브스튜디오-인사이트-메뉴",
-        "kind": "question",
-        "title": "스튜디오 메뉴가 채널별로 달라 기존 분석 메뉴 복원 문의",
-        "detail": "수강생은 유튜브 스튜디오의 분석 탭이 사라진 것처럼 보여 기존 메뉴로 되돌릴 수 있는지 물었다. 수강생 경험: 공유된 캡처에 따르면 해당 수강생의 롱폼 채널에는 인사이트가 표시됐고, 같은 수강생은 별도 쇼츠 채널에서 분석 메뉴가 유지된다고 했다. 기존 메뉴로 되돌리는 방법은 확인되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "유튜브 스튜디오",
-          "인사이트",
-          "분석"
-        ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-12"
-        ],
-        "mention_count": 3,
-        "evidence": [
-          {
-            "date": "2026-11-12",
-            "time": "18:20",
-            "who": "수강생",
-            "quote": "유툽스튜디오 분석탭 사라지고 이걸로 바뀌신분 계신가요?"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "18:22",
-            "who": "수강생",
-            "quote": "유튜브 스튜디오 메뉴 화면 캡처. 대시보드, 콘텐츠, 인사이트, 커뮤니티, 언어, 콘텐츠 감지, 수익 창출 메뉴가 보이며 인사이트에 표시가 있음.",
-            "from": "image"
-          },
-          {
-            "date": "2026-11-12",
-            "time": "18:24",
-            "who": "수강생",
-            "quote": "쇼츠는 아직 예전대로 분석으로 되어 있어요. 저는 바뀐게 롱폼입니다."
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 20
-      },
-      {
-        "key": "지옥주-강의-녹화본",
-        "kind": "question",
-        "title": "카페·픽셀링에서 못 찾은 지옥주 녹화본 게시 여부 문의",
-        "detail": "수강생이 카페와 픽셀링에서 지옥주 강의 녹화본을 찾지 못해 게시 여부를 물었다. 녹화본 게시 여부나 위치를 특정한 답은 확인되지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "지옥주",
-          "녹화본",
-          "강의자료"
-        ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-12"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-11-12",
-            "time": "15:03",
-            "who": "수강생",
-            "quote": "선생님들, 지옥주 강의 녹화본도 올라오나요? 아직 카페랑 픽셀링에 없는 것 같아서 여쭤봐용"
-          }
-        ],
-        "origin": "overdue",
-        "days_open": 20
-      },
-      {
-        "key": "지옥주-실습-배경음악",
-        "kind": "need",
-        "title": "지옥주 실습에 쓴 배경음악의 출처 안내 필요",
-        "detail": "수강생은 지옥주 실습을 따라 하며 배경음악을 어디서 받는지 물었고, 코덱스에서 불펌은 안 된다는 응답을 받았다고 했다. 시즌 5 노션자료를 공유받은 뒤 효과음은 받았다고 밝혔으며, 강사가 실습에서 사용한 배경음악의 출처를 다시 요청했다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "지옥주",
-          "배경음악",
-          "실습"
-        ],
-        "first_date": "2026-11-12",
-        "last_date": "2026-11-12",
-        "dates": [
-          "2026-11-12"
+          "2026-12-03"
         ],
         "mention_count": 2,
         "evidence": [
           {
-            "date": "2026-11-12",
-            "time": "11:42",
+            "date": "2026-12-03",
+            "time": "17:26",
             "who": "수강생",
-            "quote": "선배님들 지옥주 실습해보려는데 배경음은 어디서 받으시나요!? 코덱스 시키니 불펌은 안된다고하네요"
+            "quote": "아 검토중에 그럼 비공개한것도 본다고하면 지금 삭제해도 될까여"
           },
           {
-            "date": "2026-11-12",
-            "time": "11:52",
+            "date": "2026-12-03",
+            "time": "17:29",
             "who": "수강생",
-            "quote": "효과음은 요기서 받았는데 배경음악도 모으고 싶어서요! ㅎㅎ 아까 쌤이쓰신 챱츄츄츄츄 이런거 같은거용 ㅎㅎ"
+            "quote": "삭제하고 신청했어야는데 삭제하는건 안좋을수 있다고해서 신청했는데 2단계에서 며칠 가네요"
           }
+        ]
+      },
+      {
+        "key": "채널폐쇄-신규채널-운영",
+        "kind": "question",
+        "title": "우회 정책으로 폐쇄된 뒤 신규·기존 채널 운영 가능 여부",
+        "detail": "수강생이 우회 정책 위반과 채널 폐쇄 안내를 받은 뒤 새 채널을 만들 수 있는지 물었다. 수익창출 전인 기존 채널도 몇 개 있다고 덧붙였으나, 신규·기존 채널의 운영 가능 여부에 대한 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 5,
+        "tags": [
+          "계정",
+          "채널폐쇄",
+          "우회정책"
         ],
-        "origin": "overdue",
-        "days_open": 20
-      }
-    ],
-    "question": [
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 2,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "06:21",
+            "who": "수강생",
+            "quote": "YouTube 채널이 폐쇄된 경우 다른 YouTube 채널을 사용하거나 소유하거나 만들 수 없습니다."
+          },
+          {
+            "date": "2026-12-03",
+            "time": "06:21",
+            "who": "수강생",
+            "quote": "이렇게 확인되는데 이러면 새로운 채널은 만들 수 없나요?^^"
+          }
+        ]
+      },
+      {
+        "key": "챌린지-피드백-지연제출",
+        "kind": "question",
+        "title": "55일 챌린지 제출이 3일 늦으면 피드백 신청이 불가한가",
+        "detail": "55일 챌린지 완수가 피드백 신청 조건인지 질문했다. 제출이 3일 지난 기록이 있는 경우에도 신청할 수 있는지 확인을 요청했으며, 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 4,
+        "tags": [
+          "챌린지",
+          "피드백",
+          "제출기준"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "15:45",
+            "who": "수강생",
+            "quote": "피드백은 55일 챌린지 완수해야 신청가능한 거죠? 짐 살펴보니 3일 지나서 한 게 있던데... 신청 못하는 거죠?ㅠㅠ~~"
+          }
+        ]
+      },
+      {
+        "key": "ai쇼츠-허위콘텐츠-해당여부",
+        "kind": "question",
+        "title": "AI로 신기한 장면을 만든 쇼츠도 허위콘텐츠에 해당하는가",
+        "detail": "AI로 신기한 장면을 만들어 올리는 쇼츠가 허위콘텐츠로 분류되는지 질문했다. 해당 제작 방식에 대한 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "AI",
+          "쇼츠",
+          "콘텐츠정책"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "17:26",
+            "who": "수강생",
+            "quote": "ai로 만들어서 올리는 쇼츠들 허위컨텐츠로 되나요? 약간 신기한거 만들어내는 그런 영상이요..ㅠㅠ"
+          }
+        ]
+      },
+      {
+        "key": "광고적합성-후속영상-조회수",
+        "kind": "question",
+        "title": "광고 적합성 표시가 이후 영상 조회수에도 영향을 주는가",
+        "detail": "광고 적합성 표시 이후 영상 조회수가 10회인 상황에서 후속 영상에도 영향이 있는지 물었다. 표시와 조회수 사이의 관계에 대한 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "광고적합성",
+          "조회수"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "20:57",
+            "who": "수강생",
+            "quote": "광고 접합성 뜨면 이후 영상이 조회수가 안나오나요? 천벽도 아니고 10회 ㅡㅡ"
+          }
+        ]
+      },
+      {
+        "key": "도우인-영구거류증-요구",
+        "kind": "question",
+        "title": "도우인 설치 후 영구거류증 제출 요구에 대응법 문의",
+        "detail": "휴대폰에 도우인을 설치한 뒤 영구거류증 제출을 요구받았다는 질문이 나왔다. 같은 상황에서 이용할 수 있는지와 대응 방법에 대한 답은 없었다.",
+        "answer": "",
+        "answered_date": "",
+        "status": "unanswered",
+        "archived": false,
+        "importance": 3,
+        "tags": [
+          "도우인",
+          "인증"
+        ],
+        "first_date": "2026-12-03",
+        "last_date": "2026-12-03",
+        "dates": [
+          "2026-12-03"
+        ],
+        "mention_count": 1,
+        "evidence": [
+          {
+            "date": "2026-12-03",
+            "time": "19:47",
+            "who": "수강생",
+            "quote": "도우인 혹시 되시나요? 폰사서 설치했는데 영구거류증 제출을 요구하네요"
+          }
+        ]
+      },
       {
         "key": "ig-sorter-표시위치",
         "kind": "question",
@@ -8254,9 +8443,9 @@
         "kind": "question",
         "title": "픽셀러닝 강의 업데이트 여부와 시청 경로 확인 필요",
         "detail": "수강생이 픽셀러닝에 특정 날짜 이후 강의가 업데이트되지 않는 것에 관한 공지가 있었는지 물었다. 이어 카페에서 강의를 보면 되는지도 질문했으나, 업데이트 여부와 대체 시청 경로에 대한 답은 없었다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
+        "answer": "조교 안내: 픽셀러닝에 11월 8일 영상까지만 보이고 이후 강의를 어디서 보는지 묻자, 우선 네이버 쇼벤카페에서 보라고 안내했다.",
+        "answered_date": "2026-12-03",
+        "status": "answered",
         "archived": false,
         "importance": 3,
         "tags": [
@@ -8276,6 +8465,12 @@
             "time": "13:04",
             "who": "수강생",
             "quote": "저 궁금한게 픽셀러닝에 어느날짜 이후로 강의 업뎃 안되는건 따로 공지가 있었나요?"
+          },
+          {
+            "date": "2026-12-03",
+            "time": "14:16",
+            "who": "조교",
+            "quote": "안녕하세요 우선 네이버 쇼벤카페가서 봐주세용!"
           }
         ]
       },
@@ -8312,126 +8507,6 @@
             "time": "16:08",
             "who": "조교",
             "quote": "정확히는 API키로 일정량을 사용할 수 있는 요금제를 결제하신거에요"
-          }
-        ]
-      },
-      {
-        "key": "애드센스-동시신청-기존계정표시",
-        "kind": "question",
-        "title": "A채널 애드센스 진행 중 B채널에 기존 계정 메시지 표시",
-        "detail": "최초 애드센스 신청자가 A 채널의 2단계가 '진행 중'인 상태에서 B 채널도 신규 신청하려 했다. 활성화된 애드센스가 없는데도 이미 있다는 듯한 메시지가 표시되는 상황을 물었으며, 답은 나오지 않았다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 5,
-        "tags": [
-          "애드센스",
-          "신규신청",
-          "다중채널"
-        ],
-        "first_date": "2026-12-01",
-        "last_date": "2026-12-01",
-        "dates": [
-          "2026-12-01"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-12-01",
-            "time": "23:10",
-            "who": "수강생",
-            "quote": "현재 A 채널에서 애드센스 2단계 '진행 중' 단계인데, B 채널도 에드센스 신규로 2단계 신청하려 들어가니 아래처럼 애드센스가 이미 있다는 듯한 메세지가 나옵니다."
-          }
-        ]
-      },
-      {
-        "key": "애드센스-사업자등록-청년감면",
-        "kind": "question",
-        "title": "청년세액 감면과 애드센스 사업자 등록의 관계 확인 필요",
-        "detail": "업종코드 921505로 사업자를 낸 청년세액 감면 대상자가 애드센스에도 해당 사업자를 등록해야 혜택을 받는지 질문했다. 대화에는 등록 필요 여부나 적용 조건에 대한 답이 없었다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 5,
-        "tags": [
-          "애드센스",
-          "사업자",
-          "청년세액감면"
-        ],
-        "first_date": "2026-12-01",
-        "last_date": "2026-12-01",
-        "dates": [
-          "2026-12-01"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-12-01",
-            "time": "23:30",
-            "who": "수강생",
-            "quote": "921505 사업자 내신분들 중 청년세액 감면 해당하시는분들은 에드센스에 등록할 때 921505 사업자 등록해야지 혜택을 받을 수 있는건가요??"
-          }
-        ]
-      },
-      {
-        "key": "구독자인증-이벤트-기준",
-        "kind": "question",
-        "title": "5기 구독자 인증 이벤트의 인원 기준 확인 필요",
-        "detail": "5기 구독자 인증 이벤트에 1000명·5000명 인증은 없고 10만 인증만 있는지 질문했다. 대화에는 해당 기준을 확인해 주는 답이 없었다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "구독자인증",
-          "이벤트",
-          "5기"
-        ],
-        "first_date": "2026-12-01",
-        "last_date": "2026-12-01",
-        "dates": [
-          "2026-12-01"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-12-01",
-            "time": "13:59",
-            "who": "수강생",
-            "quote": "5기는 구독자인증 이벤트경우 1000명,5000명 인증은 없고 10만 인증만 있는걸까요?"
-          }
-        ]
-      },
-      {
-        "key": "스레드-댓글-조회수",
-        "kind": "question",
-        "title": "스레드에서 특정 댓글의 조회수가 오르는 조건 문의",
-        "detail": "수강생은 유독 댓글 하나의 조회수가 올라가는 상황에서 댓글 조회수가 언제 증가하는지 물었다. 대화에는 집계 조건에 대한 답이 없었다.",
-        "answer": "",
-        "answered_date": "",
-        "status": "unanswered",
-        "archived": false,
-        "importance": 3,
-        "tags": [
-          "스레드",
-          "댓글",
-          "조회수"
-        ],
-        "first_date": "2026-12-01",
-        "last_date": "2026-12-01",
-        "dates": [
-          "2026-12-01"
-        ],
-        "mention_count": 1,
-        "evidence": [
-          {
-            "date": "2026-12-01",
-            "time": "18:55",
-            "who": "수강생",
-            "quote": "유독 댓글 하나가 조회수를 높이는데요 댓글 조회수믄 어떨 때 올라가나요? 스레드는 처음이라 여쭤봅니다"
           }
         ]
       },
@@ -13846,6 +13921,453 @@
   },
   "archived": [
     {
+      "key": "아스트라-크레딧-플랜선택",
+      "kind": "question",
+      "title": "아스트라 200 소진 후 500 전환과 5,000 크레딧 충전 비교 요청",
+      "detail": "아스트라 200 플랜을 쓰던 수강생이 크레딧을 소진한 뒤 500 플랜으로 올릴지, 5,000 크레딧을 충전할지 물었다. 크레딧 충전이 비효율적이라고 들었다는 수강생 댓글은 있었으나 두 선택지를 비교할 수치나 조건은 제시되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 3,
+      "tags": [
+        "아스트라",
+        "크레딧",
+        "요금제"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 1,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "18:19",
+          "who": "수강생",
+          "quote": "아스트라 200 사용 중인데, 크레딧을 다 사용했는데요. 플랜을 500으로 업그레이드 하는게 좋을지, 아니면 5,000 크레딧을 충전을 하는게 좋을지요?"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "애드센스-가족명의-세금정보",
+      "kind": "question",
+      "title": "가족 명의 애드센스의 신분증과 지급계좌 기준 확인 필요",
+      "detail": "수강생은 가족 명의 애드센스에 자기 통장을 지급계좌로 등록할 때 계정주인 신분증으로 인증하면 되는지, 운전면허증을 쓸 수 있는지 물었다. 수강생 경험: 한 수강생은 가족 명의 계정에 처음부터 자기 통장을 등록했고, 미국 세금정보는 계정주인 정보를 입력했다고 답했다. 질문한 수강생은 인증을 시도하겠다고 했으며 신분증 인정 여부와 인증 결과는 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 5,
+      "tags": [
+        "애드센스",
+        "신분증",
+        "세금정보",
+        "지급계좌"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 3,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "00:06",
+          "who": "수강생",
+          "quote": "가족명의 애드센스인데, 그 사람꺼로 인증하면 되나요? 수익금 지급 통장은 제 계좌로 등록할거라서요. 이부분이 헷갈리네요."
+        },
+        {
+          "date": "2026-11-12",
+          "time": "00:18",
+          "who": "수강생",
+          "quote": "업데이트요? 전 처음부터 제 통장으로 했죠. 계정주인은 가족이구요"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "00:20",
+          "who": "수강생",
+          "quote": "통장은 텐배그님 계좌를 등록하셨고, 미국세금정보는 애드센스 계정주인의 정보를 입력하신거에요?"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "야담-지침서-빈파일",
+      "kind": "need",
+      "title": "야담 지침서 압축파일이 비어 보여 71KB 파일 확인 필요",
+      "detail": "11월에 들어온 수강생이 야담 지침서 압축파일에 내용이 보이지 않는다고 했다. 수강생 답: 23:51에 반디집으로 압축을 풀어 보라고 안내했다. 질문자는 시도하겠다고 한 뒤 23:52에 파일 크기가 71KB라며 내용이 없는 것 아니냐고 다시 물었고, 정상 파일 여부나 압축 해제 결과는 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 4,
+      "tags": [
+        "야담",
+        "지침서",
+        "압축파일",
+        "반디집",
+        "압축 해제",
+        "다운로드"
+      ],
+      "first_date": "2026-11-09",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "mention_count": 4,
+      "evidence": [
+        {
+          "date": "2026-11-09",
+          "time": "22:53",
+          "who": "수강생",
+          "quote": "야담 지침서 다운받았는데 비어있는 파일이라고 떠서요 혹시 도움 받을 수 있을까요?"
+        },
+        {
+          "date": "2026-11-10",
+          "time": "20:21",
+          "who": "수강생",
+          "quote": "2주차 강의를 듣고 있는데요, 조교님께서 올려주신 야담 지침서 파일이 공지방에서는 만료됐다고 나오고, 카페 자료실에서는 빈 파일로 열려서요 😢"
+        },
+        {
+          "date": "2026-11-10",
+          "time": "21:25",
+          "who": "수강생",
+          "quote": "이거 아스트라한테 압축풀어달라고 해보세요. 윈도우에서 그냥 풀면 안보이더라구요. 알집인가?? 그걸로 해야한다던데 전 아스트라가 해줬어요"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "23:51",
+          "who": "수강생",
+          "quote": "저는 11월에 들어온 수강생인데요. 야담지침파일을 다운받으려고 들어갔는데, 압축파일에 내용이 없어요ㅠ"
+        }
+      ],
+      "days_open": 24
+    },
+    {
+      "key": "양봉감독실-로그인-재가입",
+      "kind": "need",
+      "title": "양봉감독실 로그인 오류로 재가입한 수강생 승인 확인 필요",
+      "detail": "수강생은 양봉감독실 아이디와 비밀번호를 정확히 입력했는데 로그인이 되지 않는다고 했다. 조교 안내: 18:10에 재가입하면 승인하겠다고 했다. 수강생은 18:51에 재가입을 알렸으며 승인 완료나 로그인 복구는 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 3,
+      "tags": [
+        "양봉감독실",
+        "로그인",
+        "가입승인"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 1,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "18:06",
+          "who": "수강생",
+          "quote": "양봉감독실 아이디.비번 정확히 입력했는데 로그인이 안됩니다"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "위챗페이-여권만료-대체결제",
+      "kind": "question",
+      "title": "여권 만료 시 위챗페이 인증과 알리페이 대체 결제 문의",
+      "detail": "수강생은 여권이 만료된 상태에서 위챗페이 충전용 본인인증에 다른 신분증을 쓸 수 있는지, 위챗페이로만 결제해야 하는지 물었다. 조교 답: 알리페이 결제가 가능하면 사용해도 된다고 안내했고, 이어 기억이 나지 않는다고 했다. 다른 신분증의 인증 가능 여부와 해당 결제에서 알리페이를 지원하는지는 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 3,
+      "tags": [
+        "위챗페이",
+        "알리페이",
+        "본인인증",
+        "결제"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 1,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "13:06",
+          "who": "수강생",
+          "quote": "위쳇페이 충전해서 결제진행하려고 하는데 본인인증 여권으로 밖에 안되나요?? 여권 만료된거 갱신을 못했는데,,"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "유튜브스튜디오-인사이트-메뉴",
+      "kind": "question",
+      "title": "스튜디오 메뉴가 채널별로 달라 기존 분석 메뉴 복원 문의",
+      "detail": "수강생은 유튜브 스튜디오의 분석 탭이 사라진 것처럼 보여 기존 메뉴로 되돌릴 수 있는지 물었다. 수강생 경험: 공유된 캡처에 따르면 해당 수강생의 롱폼 채널에는 인사이트가 표시됐고, 같은 수강생은 별도 쇼츠 채널에서 분석 메뉴가 유지된다고 했다. 기존 메뉴로 되돌리는 방법은 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 3,
+      "tags": [
+        "유튜브 스튜디오",
+        "인사이트",
+        "분석"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 3,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "18:20",
+          "who": "수강생",
+          "quote": "유툽스튜디오 분석탭 사라지고 이걸로 바뀌신분 계신가요?"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "18:22",
+          "who": "수강생",
+          "quote": "유튜브 스튜디오 메뉴 화면 캡처. 대시보드, 콘텐츠, 인사이트, 커뮤니티, 언어, 콘텐츠 감지, 수익 창출 메뉴가 보이며 인사이트에 표시가 있음.",
+          "from": "image"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "18:24",
+          "who": "수강생",
+          "quote": "쇼츠는 아직 예전대로 분석으로 되어 있어요. 저는 바뀐게 롱폼입니다."
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "제삼자-저작권신고-대응",
+      "kind": "question",
+      "title": "원작자가 아닌 쇼츠 게시자의 저작권 신고 대응 문의",
+      "detail": "수강생은 원작자가 따로 있고, 자신과 비슷한 쇼츠를 올린 게시자가 자기 영상을 신고했다고 설명했다. 저작권일치동영상에 표시됐을 가능성은 수강생의 추정이며, 신고에 어떻게 대응할지 물었다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 5,
+      "tags": [
+        "저작권",
+        "신고",
+        "쇼츠"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 1,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "19:24",
+          "who": "수강생",
+          "quote": "원작자는 따로있고, 원작자아닌사람이 쇼츠만들어서 올린게 제꺼랑 비슷해서 저작권일치동영상에 떳는지 제 영상을 신고했는데 , 어떻게 하면되는지 아시는분 있으신가요?"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "지옥주-강의-녹화본",
+      "kind": "question",
+      "title": "카페·픽셀링에서 못 찾은 지옥주 녹화본 게시 여부 문의",
+      "detail": "수강생이 카페와 픽셀링에서 지옥주 강의 녹화본을 찾지 못해 게시 여부를 물었다. 녹화본 게시 여부나 위치를 특정한 답은 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 3,
+      "tags": [
+        "지옥주",
+        "녹화본",
+        "강의자료"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 1,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "15:03",
+          "who": "수강생",
+          "quote": "선생님들, 지옥주 강의 녹화본도 올라오나요? 아직 카페랑 픽셀링에 없는 것 같아서 여쭤봐용"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "지옥주-실습-배경음악",
+      "kind": "need",
+      "title": "지옥주 실습에 쓴 배경음악의 출처 안내 필요",
+      "detail": "수강생은 지옥주 실습을 따라 하며 배경음악을 어디서 받는지 물었고, 코덱스에서 불펌은 안 된다는 응답을 받았다고 했다. 시즌 5 노션자료를 공유받은 뒤 효과음은 받았다고 밝혔으며, 강사가 실습에서 사용한 배경음악의 출처를 다시 요청했다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 3,
+      "tags": [
+        "지옥주",
+        "배경음악",
+        "실습"
+      ],
+      "first_date": "2026-11-12",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-12"
+      ],
+      "mention_count": 2,
+      "evidence": [
+        {
+          "date": "2026-11-12",
+          "time": "11:42",
+          "who": "수강생",
+          "quote": "선배님들 지옥주 실습해보려는데 배경음은 어디서 받으시나요!? 코덱스 시키니 불펌은 안된다고하네요"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "11:52",
+          "who": "수강생",
+          "quote": "효과음은 요기서 받았는데 배경음악도 모으고 싶어서요! ㅎㅎ 아까 쌤이쓰신 챱츄츄츄츄 이런거 같은거용 ㅎㅎ"
+        }
+      ],
+      "days_open": 21
+    },
+    {
+      "key": "픽셀링-pc간-연동",
+      "kind": "need",
+      "title": "다른 PC에서 픽셀링 프리셋·대화를 쓰는 법 안내 필요",
+      "detail": "1강부터 따라가는 중도 합류 수강생이 다른 PC에 로그인할 때 프리셋과 대화가 자동으로 연동되는지, 픽셀링 강의에 설명이 나오는지 물었다. 강사 답: 12:32에 당일 오후 설명을 예고했다. 16:11에는 다른 수강생이 PC 한 대에서만 사용할 수 있는지 물었으며, 대화에서 실제 설명은 확인되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 4,
+      "tags": [
+        "픽셀링",
+        "프리셋",
+        "대화",
+        "PC",
+        "채팅",
+        "PC 연동"
+      ],
+      "first_date": "2026-11-10",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "mention_count": 3,
+      "evidence": [
+        {
+          "date": "2026-11-10",
+          "time": "13:09",
+          "who": "수강생",
+          "quote": "픽셀링 프리셋 저장한 것은 다른 컴퓨터에서 열어도 연동이 안되나요?"
+        },
+        {
+          "date": "2026-11-10",
+          "time": "21:04",
+          "who": "수강생",
+          "quote": "픽셀링을 다른 컴퓨터에서 로그인했더니 프리셋도 연동이 안되고 채팅도 연동이 안되는데 원래 이런건가요?"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "12:31",
+          "who": "수강생",
+          "quote": "픽셀링 프리셋이나 대화등은 다른 컴퓨터로 로그인 할시에는 자동으로 연동이 안되는거죠? 픽셀링 강의보면 나올까요?"
+        }
+      ],
+      "days_open": 23
+    },
+    {
+      "key": "픽셀링-저장위치-이동정체",
+      "kind": "need",
+      "title": "픽셀링 외장 SSD 이전 오류, 크롬 원격 확인 대기",
+      "detail": "수강생이 C 드라이브 용량 때문에 픽셀링 데이터를 외장 SSD로 옮기려 했으나 오류가 계속돼 확인을 요청했다. 13:11에 구글 크롬 원격 데스크톱 준비 여부를 물으며 원격 확인을 예고했다. 원격 확인 결과와 이전 절차는 공유되지 않았다.",
+      "answer": "",
+      "answered_date": "",
+      "status": "unanswered",
+      "archived": true,
+      "importance": 4,
+      "tags": [
+        "픽셀링",
+        "외장 SSD",
+        "원격지원",
+        "저장공간",
+        "저장소",
+        "저장위치"
+      ],
+      "first_date": "2026-10-23",
+      "last_date": "2026-11-12",
+      "dates": [
+        "2026-10-23",
+        "2026-10-31",
+        "2026-11-02",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12"
+      ],
+      "mention_count": 16,
+      "evidence": [
+        {
+          "date": "2026-11-11",
+          "time": "13:36",
+          "who": "수강생",
+          "quote": "현 상황 : C(픽셀링 설치)+D(픽셀링 데이타) 문제점 : 저장공간 옮기는데 에러 발생"
+        },
+        {
+          "date": "2026-11-11",
+          "time": "13:36",
+          "who": "수강생",
+          "quote": "문의3) 픽셀링 데이타(D드라이브) 외장하드/구글드라이브로 옮기는 방법 또는 옮기지 않고 추가 저장공간 사용하는 방법"
+        },
+        {
+          "date": "2026-11-11",
+          "time": "15:09",
+          "who": "수강생",
+          "quote": "- 픽셀링 데이타 외장하드/구글드라이브로 옮기는 방법 또는 옮기지 않고 추가 저장공간 사용하는 방법"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "13:10",
+          "who": "수강생",
+          "quote": "C 드라이브 용량 때문에 외장 SSD 이동하려는데 아직 오류가 나는 것 같습니다 바쁘시겠지만 시간되실 때 확인 부탁드립니다"
+        },
+        {
+          "date": "2026-11-12",
+          "time": "13:11",
+          "who": "수강생",
+          "quote": "원격으로 확인해보겠습니다 구글 크롬 원격 데스크톱 준비가 되셨을까요?"
+        }
+      ],
+      "days_open": 41
+    },
+    {
       "key": "gpt-계정확인-로그인실패",
       "kind": "need",
       "title": "GPT에 다시 로그인해도 계정 확인 실패로 작업 중단",
@@ -13874,7 +14396,7 @@
           "quote": "갑자기 계정 확인 실패가 떠서 어떤 작업도 할수가 없어서요 gpt로그인 몇번을 해봐도 로그인 상태가 아닌걸로 보이고 계정확인실패 에서 변동이 없습니다 도움부탁드립니다ㅜ!"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "롱폼-수익창출조건-업로드빈도",
@@ -13905,7 +14427,7 @@
           "quote": "깡통에 롱폼 1일1영상하고 있는데 수창조건 채워도 그냥 계속 1일1영상 킵고잉하면 되나요?"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "신규채널-실시간-급락",
@@ -13948,7 +14470,7 @@
           "quote": "저는 저작권, 채널삭제 뭐 이런거 되기전에 이런일이생기나하고 걱정했네요 넘 감사합니당"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "인스타쇼핑-자동dm-미수신",
@@ -13986,7 +14508,7 @@
           "quote": "둘다 만들어보고 실험 중인데 오류인지 자동 DM이 안와서 진도가 안나가네요🤣"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "클로드-codex-성능비교",
@@ -14017,7 +14539,7 @@
           "quote": "코덱스는 어떤걸로 결제해야 코덱스 pro20 정도 성능나오나요?"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "픽셀링-원클릭-영상재수집",
@@ -14060,7 +14582,7 @@
           "quote": "앗 구버전인거 같습니다 죄송합니다 강의보고 다시 따라가보겠습니다!"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "해외원본-유튜브활동-재편집",
@@ -14091,7 +14613,7 @@
           "quote": "원본영상으로 쓸만한 해외 크리에이터를 인스타그램으로 찾았는데 유튜브를 최근까지 활발히 하고있더라구요,,이럴 경우 영상의 구조,템플릿 등 바꿔서 올려봐도 될까요??"
         }
       ],
-      "days_open": 21
+      "days_open": 22
     },
     {
       "key": "롱폼-프로그램-승인대기",
@@ -14148,7 +14670,7 @@
           "quote": "아직까지 프로그램 승인이 안 났다고 하던데요."
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "브루-타입캐스트-음성적용",
@@ -14179,7 +14701,7 @@
           "quote": "프로그램 너무 좋은거 같아요. 브루로 가져와서 혹시 tts를 타입캐스트로 사용하고 싶으면 어떻게 하면 되나요?"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "쇼츠-플랫폼별-분석자료",
@@ -14210,7 +14732,7 @@
           "quote": "영상 분석좀 많이 해보려고 하는데 혹시 인스타 유투브 틱톡등 쇼츠 분석하는 법 자료 올라온게 있을까요???"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "야담-대사장면-영상생성",
@@ -14247,7 +14769,7 @@
           "quote": "이게 중간정도로 생성해도 영상 생성하는 갯수가 너무 많이 달라서 그록 4만원짜리가 어떨땐 15프로 어떨땐 28프로 이렇게 사용이 되는데.."
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "야담-썸네일-교체주기",
@@ -14284,7 +14806,7 @@
           "quote": "조교님 썸넬은 클릭률 저조하면 몇일에 한번씩 바꾸는게 나을까요?"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "야담-썸네일-레퍼런스재작업",
@@ -14315,7 +14837,7 @@
           "quote": "저 강의때 대충따라하던거 퀄 넘안좋아서 다시 다짜고싶은데 그럼첨부터 썸네일 래퍼런스 10 개넣는것부터다시해야할까요?"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "야담-채널삭제-이의신청",
@@ -14358,7 +14880,7 @@
           "quote": "혹시 이런 건으로 채널 삭제 당해서 이의 신청 해보신 선배님들 계실까욤?"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "양봉감독실-인물의상-대본에러",
@@ -14389,7 +14911,7 @@
           "quote": "인물의상에서 몇번해도 대본에러가 뜨는데 해결하신분 있으시면 방법좀 알려주세요"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "일본-라쿠텐-쇼핑연결",
@@ -14435,7 +14957,7 @@
           "quote": "한국에서 일본 라쿠텐 태그하는 방법 아시는 분 계실까요?"
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "타입캐스트-롱폼-목소리",
@@ -14466,7 +14988,7 @@
           "quote": "혹시 롱폼 제작할때 타입캐스트에서 자연스럽게 사용 가능한 캐릭터 추천해주실수 있으신가요~? 필재로 10분 길이 넘어가는거 만들어보는데 버벅이는 구간이 많아서요!"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "팬튜브-수익창출위반-항소",
@@ -14510,7 +15032,7 @@
           "quote": "질문요!! 수익창출위반항소 재사용 항소랑 똑같이하면 되는걸까요??아시는분"
         }
       ],
-      "days_open": 22
+      "days_open": 23
     },
     {
       "key": "항소실패-동일애드센스-영향",
@@ -14568,7 +15090,7 @@
           "quote": "안한다고 했을때 정지되고나서 나머지 3개 채널 각기 다른 애드센스로 옮겨도 괜찮은가요?"
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "애드센스-계좌-연결시점",
@@ -14599,7 +15121,7 @@
           "quote": "저 이제 그냥 있으면되나요..? 에센 계좌연결은 언제하는거죤"
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "양봉감독실-gpu-설치지연",
@@ -14636,7 +15158,7 @@
           "quote": "최근패치 된거 설치해서 해보세요 안되는거있으면"
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "인스타-초기조회수-채널교체",
@@ -14667,7 +15189,7 @@
           "quote": "조회수가 100~500 안밖으로 나옵니다 1000만~100만이상 영상으로 제작했었는데요 꾸준히 영상을 업로드하는게 맞는지 다시 채널파서 처음부터 하는게 좋을지~"
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "크롬분리-스튜디오-지메일",
@@ -14705,7 +15227,7 @@
           "quote": "저는 크롬분리로 다 분리되잇든데? 각각 합쳐져있으면 분리가 아니지않을가요?"
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "픽셀링-숏폼-그림체변경",
@@ -14736,7 +15258,7 @@
           "quote": "정규강의에서 픽셀링 롱폼유통 프로그램 그림체변경 추후업뎃될거 보여주셧잖아요 숏폼 그림체변경도 되나요?"
         }
       ],
-      "days_open": 23
+      "days_open": 24
     },
     {
       "key": "픽셀링-프리셋-엔진전환",
@@ -14793,7 +15315,7 @@
           "quote": "기존 엔진1에서 하던 프리셋을 사용하니 편집기에는 한 파일로만 열린다고 해서 엔진2 프리셋으로 저장등.이것저것 명령어를 주고 시도해봤지만 실패해서 문의드립니다."
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "수익화-보안코드-인증오류",
@@ -14837,7 +15359,7 @@
           "quote": "핸드폰으로 해도 이화면이 뜨는데 보안코드 진짜 다 새로고침하고 핸펀 pc 다 껐다켜고 다해봤는데도 오류라고 나오는데 방법 없을까요 ㅠ ㅠ"
         }
       ],
-      "days_open": 24
+      "days_open": 25
     },
     {
       "key": "야담-조회수영-채널교체",
@@ -14875,7 +15397,7 @@
           "quote": "조회수 0은 이상한데요??? 저는 작은거 10-30은 나오던데..혹시 노출 어떻게 되는지 보셨어요?"
         }
       ],
-      "days_open": 24
+      "days_open": 25
     },
     {
       "key": "영상-동시비공개-개수",
@@ -14914,7 +15436,7 @@
           "quote": "혹시 기존에 있는 롱폼+숏폼 영상 전체 비공개 한번에 하는건 안좋을까요?100개정도 됩니다"
         }
       ],
-      "days_open": 28
+      "days_open": 29
     },
     {
       "key": "예능-공용프리셋-업로드실패",
@@ -14945,7 +15467,7 @@
           "quote": "예능반 오늘 만든 프리셋이 계속 공용으로 업로드가 안 되어서!! 내일~모레 사이에 다른 컴으로도 해 보고 이것저것 좀 더 해 보고 공용 프리셋으로 업로드 해 두겠습니다!! 🥲🥲"
         }
       ],
-      "days_open": 24
+      "days_open": 25
     },
     {
       "key": "전자책-결제후-미수신",
@@ -14997,7 +15519,7 @@
           "quote": "아직이요! 월요일 오전에 합산해서 보내드릴예정입니다"
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "autodl-영상서버-연결지연",
@@ -15040,7 +15562,7 @@
           "quote": "안되시면 고민하지마시고 메일보내주세요"
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "브랜드계정-고급인증-요구",
@@ -15070,7 +15592,7 @@
           "quote": "혹시 요즘 브랜드계정도 고급인증하라고 뜨는거 맞나용..?"
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "숏헌터-리스트업-채널수",
@@ -15100,7 +15622,7 @@
           "quote": "수업중에 언급하셨을수 있지만 기억이 안나서. 숏헌터 리스트업 채널 몇개 정도 되어 있나요? 기준점을 삼고 싶어서.."
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "웹소설원작-영상화-저작권",
@@ -15137,7 +15659,7 @@
           "quote": "그리고 웹소설보고 만든거 같다고 생각은 되어도. 증명은 안되니까요"
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "인스타-드라마계정-수익연결",
@@ -15174,7 +15696,7 @@
           "quote": "요거 좋은 계정인데 오늘 강의 한번 들어보시죠!"
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "전자책-gpt-구매가격",
@@ -15205,7 +15727,7 @@
           "quote": "은하님 전자책에 있는 지피티 구매가격 지금도 맞는걸까요??"
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "전자책-웹뷰어-열람방식",
@@ -15262,7 +15784,7 @@
           "quote": "폰으로봐야 잘봐지네여 컴터로 보면 종이 물에적신것처럼 흐릿"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "코덱스-채팅입력-지연",
@@ -15305,7 +15827,7 @@
           "quote": "저는 예전에 vidiq랑 충돌해서 그랬던적 있습니다 그래서 그거 항시사용 꺼놓고 유툽에서 볼때만 켰더니 원활히 됐던적이 있습니다..."
         }
       ],
-      "days_open": 25
+      "days_open": 26
     },
     {
       "key": "autodl-위챗페이-충전정체",
@@ -15336,7 +15858,7 @@
           "quote": "저는 위쳇으로 큐알찍고 넘어가면 \"결재 진행\"에서 게속 뭠춰 있는데. 온갖 방법을 다 써도 안넘어 가기에, 무슨 원인인지 찾지 못하겠네요."
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "otp-설정키-분실복구",
@@ -15379,7 +15901,7 @@
           "quote": "그 큐알을 열몇자리 코드로만들어서 사이트에서 볼수있게한게 2fa인기머시긴가 그거고"
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "드라마쇼츠-저작권-길이제한",
@@ -15410,7 +15932,7 @@
           "quote": "제가 한것은 원래 드라마 짜집기 해서 좌우반전 채도명도대비 영상배속도 바꾸고 했는데요.ㅠ 저작권 소유자가 설정한 길이 제한을 초과하는 콘텐츠라고 나와요.ㅠㅠ"
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "양봉감독실-밑그림-fetch",
@@ -15453,7 +15975,7 @@
           "quote": "양봉감독실 관련 모든 문의사항은 메일로 보내주세요"
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "제미나이-pro-아르곤지원",
@@ -15497,7 +16019,7 @@
           "quote": "네 아마 pro에서도 조금의 아르곤 사용량을 주었던거 같아요 그걸 다쓴거 같구요"
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "픽셀링-롱폼-프리셋제한",
@@ -15541,7 +16063,7 @@
           "quote": "최대한 가편집 할거 진행하고 마지막에 엔진1로 전환해서 프리셋 저장해야 겠네요."
         }
       ],
-      "days_open": 26
+      "days_open": 27
     },
     {
       "key": "픽셀링-채팅창-우클릭업로드",
@@ -15580,7 +16102,7 @@
           "quote": "픽셀링 업데이트 후 방에서 영상 옆 클릭하여 유튜브로업로드 하기 없어졌어요ㅠ 저만 이러나요??"
         }
       ],
-      "days_open": 28
+      "days_open": 29
     },
     {
       "key": "픽셀링-편집자-슬롯누락",
@@ -15625,7 +16147,7 @@
           "quote": "@수강생 문의 남겼어용 편집자 연결 확인 부탁드려용"
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "2차인증-채널삭제-재생성",
@@ -15671,7 +16193,7 @@
           "quote": "그러면 혹시 브랜드 채널 1개 만들었던거를 삭제하고 브랜드 채널0개 상태에서 1개를 다시 만들면 번호인증 안시킬까요?"
         }
       ],
-      "days_open": 28
+      "days_open": 29
     },
     {
       "key": "수창정지-인증폰-재사용",
@@ -15703,7 +16225,7 @@
           "quote": "[A폰]에 연결해둔 해수창 채널 연좌제로 수창정지 됐어요. 이 [A폰]에서 이 계정을 삭제하고 다른 수창 채널 계정 넣어서 인증해도 될까요?"
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "일반중복콘텐츠-허위-항소",
@@ -15735,7 +16257,7 @@
           "quote": "[일반적인 콘텐츠 또는 중복콘텐츠]로 허위 날라왔는데 이거 항소율 어떤가요? 예전 허위 생각하면 되나요? 항소 안해야하나요....?????????????? 롱폼 채널에 날라왔네요"
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "장기미업로드-수익화-재신청",
@@ -15766,7 +16288,7 @@
           "quote": "예전에 수창채널 사고 운영하다가 사정상 6개월을 못 올려서 수창이 풀렸는데 전자책의 노하우로 시간 채워진다면 정상적으로 다시 수창 될까요?"
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "재사용-항소실패-업로드지속",
@@ -15798,7 +16320,7 @@
           "quote": "재사용 실패는 90일뒤 재신청 전까지 그냥 두나요??? 아님 계속 올리나요??"
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "클로드-api결제-프로추가",
@@ -15829,7 +16351,7 @@
           "quote": "저기 선배님들 ,,클로드 api결제했는데 프로로 다시 결제해야하는건가요??"
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "픽셀링-프리셋-서브작가역할",
@@ -15861,7 +16383,7 @@
           "quote": "프리셋으로는 보통 디자인이고 영상 흐름, 대본은 서브작가를 꼭 써야할까요? 아니면 프리셋만 열심히 패면 대본도 어느정도 나오나 질문드립니다."
         }
       ],
-      "days_open": 27
+      "days_open": 28
     },
     {
       "key": "깡통계정-공기계-로그인필요",
@@ -15892,7 +16414,7 @@
           "quote": "채널3개 다 폰으로 구글 계정 가입할때 전화번호인증 없이 가입 후 폰에서 기기삭제 후 PC에 로그인해서 업로드 중인데 꼭 공기계에 계정을 다 로그인시켜서 할 필요는 없는거죵 ,,?"
         }
       ],
-      "days_open": 28
+      "days_open": 29
     },
     {
       "key": "아스트라-강의-프롬프트",
@@ -15929,7 +16451,7 @@
           "quote": "무화과 조교님 이름도 이쁘시고 목소리도 이쁘시고, 강의도 넘 좋으시고 최고 최고!!!!"
         }
       ],
-      "days_open": 28
+      "days_open": 29
     },
     {
       "key": "저작권-원작자-삭제요구",
@@ -15966,7 +16488,7 @@
           "quote": "수창채널이라 고민입니다 혹시 원작자가 신고하면 어떻게 되는지도 궁금합니다 고수분들 부탁드립니다"
         }
       ],
-      "days_open": 28
+      "days_open": 29
     },
     {
       "key": "쇼츠채널-롱폼-시작순서",
@@ -15997,7 +16519,7 @@
           "quote": "전에 누가 쇼츠채널에 롱폼 올리면 안좋으니 할거면 롱폼부터 시작하라던데 이것도 상관없는거죠?"
         }
       ],
-      "days_open": 29
+      "days_open": 30
     },
     {
       "key": "인물생성-캐릭터-고정방법",
@@ -16027,7 +16549,7 @@
           "quote": "플에서 대본넣고 인물생성하고 그림만드는데 인물을 고정시키는 방법은 없을까요? 어머니랑 할머니랑 자꾸 틀려요"
         }
       ],
-      "days_open": 29
+      "days_open": 30
     },
     {
       "key": "중급인증-얼굴인증-기기선택",
@@ -16079,7 +16601,7 @@
           "quote": "1. 제가 알기론 얼굴인증은 폰이랑은 다른걸로 알아요 2. 공기계 사는건 깡통 만들려고 사는거고요 3. 얼굴인증은 저는 여러폰으로 제얼굴 아내얼굴 다씁니다 ㅋ"
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "랭킹형-레퍼런스-조회정체",
@@ -16111,7 +16633,7 @@
           "quote": "제가 랭킹형을 하는데 영상 주제를 레페런스 채널에서 따라하는데 별로인걸까요? 계속 천벽에 막히네요"
         }
       ],
-      "days_open": 30
+      "days_open": 31
     },
     {
       "key": "아스트라-gpt-재가입요구",
@@ -16142,7 +16664,7 @@
           "quote": "그동안 작업을 잘하고 했었는데 오늘 갑자기 GPT에 또 가입하라고 뜨는데 이게 맞나요?"
         }
       ],
-      "days_open": 30
+      "days_open": 31
     },
     {
       "key": "저작권신고-메일-통지시점",
@@ -16173,7 +16695,7 @@
           "quote": "저 저작권 신고로 궁금한게 있는데 신고당하면 메일이 바로오나요?"
         }
       ],
-      "days_open": 30
+      "days_open": 31
     },
     {
       "key": "클로드-대화-초기화주기",
@@ -16204,7 +16726,7 @@
           "quote": "혹시 클로드 사용하는분 계신가요? gpt만큼 초기화를 자주 해주는지 궁금하네요.."
         }
       ],
-      "days_open": 30
+      "days_open": 31
     },
     {
       "key": "mp4-업로드-화질저하",
@@ -16235,7 +16757,7 @@
           "quote": "그리고 올린영상이 화질이 엄청 안좋은데 왜그럴까요? Mp4로 내보내기했습니다!"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "pdf자료-코덱스-픽셀링활용",
@@ -16266,7 +16788,7 @@
           "quote": "코덱스와 픽셀링을 사용하는데도 도움이 많이 되겠죠?.. 클로드 코드 중심이 아닌가.. 초보 입장에서 살짝 염려 되서요."
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "강의-줌채팅-저장본",
@@ -16297,7 +16819,7 @@
           "quote": "환님 강의 오늘 줌 채팅 저장 하신 분 계실까요? 다시 보기 하면서 보려고 하는데 혹시 계시면 부탁좀 드릴게요~~"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "구글계정-전환-패스키반복",
@@ -16334,7 +16856,7 @@
           "quote": "저도 들어가니 전부 패스키하라고 떠서 양봉여리님께 문의했더니 그냥 하라고하셔서 그냥 했네요."
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "야담-썸네일-그림체불일치",
@@ -16371,7 +16893,7 @@
           "quote": "아.. 야담 만들었는데 마지막에 썸네일은 어디서만드나요? 첨에 만들었건건 반포님 프로그램에서 만든거랑 그림체가 다른데.. 머리가 안돌아가네요 ㅠ"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "영상작업-컴퓨터-부품선택",
@@ -16402,7 +16924,7 @@
           "quote": "저희 영상 작업하는데 컴퓨터 구매할 때 부품 중에 어떤걸 중요하게 생각하고 구매해야 하나요?"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "정규강의-회차번호-오표기",
@@ -16433,7 +16955,7 @@
           "quote": "룰루쌩 정규강의 6강이 카페에 5 강이라고 되어있어요 관리자분 제목 수정 부탁드려용~^^"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "픽셀링-구글드라이브-연결",
@@ -16491,7 +17013,7 @@
           "quote": "제가 가장 궁금한 점은 Google Drive 연동 후 '이 PC만 정리' 기능을 사용하면, 이 두 폴더의 데이터도 Google Drive에 보관하고 PC에서는 삭제해 저장 공간을 확보할 수 있느냐는 것입니다."
         }
       ],
-      "days_open": 40
+      "days_open": 41
     },
     {
       "key": "픽셀링-기기간동기화-오류",
@@ -16522,7 +17044,7 @@
           "quote": "노트북에서 컴으로 픽셀링 기존 데이터들 동기화 하는중인데 이런 에러도 같이 뜨는데 정상일까요? 지금 오랫동안 옮겨지고는 있어요"
         }
       ],
-      "days_open": 32
+      "days_open": 33
     },
     {
       "key": "강의-3주차-자막누락",
@@ -16559,7 +17081,7 @@
           "quote": "@수강생 님~ 오늘 올라온 양봉여리님 3주차 강의 자막 좀 켜주세요~"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "깡통계정-본인인증-실패",
@@ -16590,7 +17112,7 @@
           "quote": "요즘 깡통계정 새로운 대응법 있을까요? \"본인 인증을 할수 없습니다\" 18일 묵혀놨다가 오늘 로그인 한뒤 2차인증 하려니 이런 메시지가 뜨네요 ㅠ"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "드라마-다시보기-롱폼제작",
@@ -16621,7 +17143,7 @@
           "quote": "저희 혹시 드라마 다시보기 롱폼 이런게 제작이 가능한가요?"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "모바일-썸네일수정-앱종료",
@@ -16652,7 +17174,7 @@
           "quote": "혹시 폰으로 썸네일 수정하려고 연필 누르면 갑자기 앱 종료되버리는 현상 겪어보신분 계신가요?"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "애드센스-개인명의-법인계좌",
@@ -16683,7 +17205,7 @@
           "quote": "안녕하세요 ! 혹시 개인명의로 신청한 애드센스 계좌를 법인계좌로 변경해서 법인 매출로 찍어도될까요 ?"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "일본-멀티유즈-조회급락",
@@ -16714,7 +17236,7 @@
           "quote": "일본 멀티유즈 하시는 분들 조회수 잘 나오나요? 며칠전부터 폭락하더니 다시 살아나다가 엊그제부터 또 폭락해서 안돌아오네요 ㅠㅠ 멀티도 이제 진짜 빡세게 해야하나봅니다 ㅠ"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "입모양-애니메이션-도구요금제",
@@ -16746,7 +17268,7 @@
           "quote": "질문있습니다. 입모양 애니메이션 효과는 아스트라로는 못하나요? 그록을 써야한다면 Plus: $8 / 월 이 요금제로도 가능할까요?"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "정규강의-초보-수강순서",
@@ -16792,7 +17314,7 @@
           "quote": "유튜브도 아예 처음이라 하나도 모르고 픽셀링 설치, 아스트라는 노는형님 조교님 강의 보고 했는데 그 이상 진도는 못나가고 결제 금액만 나가고 있습니다"
         }
       ],
-      "days_open": 40
+      "days_open": 41
     },
     {
       "key": "첫영상-피드미노출-대기기간",
@@ -16829,7 +17351,7 @@
           "quote": "초반인트로에 효과음도 넣고 배경음악도 깔도 나름 차별화를 한거같은데 10일은 기다려 봐야할까요?"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "픽셀링-tts-영상누락",
@@ -16861,7 +17383,7 @@
           "quote": "tts를 선택하긴 했는데 적용이 안되내요. 어찌하여 영상제작햇는데 tts가 전혀 들어가질 않네요.. 혹시 해결하신분 있을런지요?"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "픽셀링-실행-오류",
@@ -16892,7 +17414,7 @@
           "quote": "저기 개발자님~ 픽셀링을 켰더니 또 이런 에러 메시지가 뜨면서 열리지가 않는데, 지원쫌 부탁드려요~"
         }
       ],
-      "days_open": 33
+      "days_open": 34
     },
     {
       "key": "애드센스-세금정보-주소입력",
@@ -16929,7 +17451,7 @@
           "quote": "아무 곳이나 영어로만 하심되영 확인 안해용~~~~"
         }
       ],
-      "days_open": 34
+      "days_open": 35
     },
     {
       "key": "구글-대화동기화-연결오류",
@@ -16973,7 +17495,7 @@
           "from": "image"
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "로그인공기계-최소사양-플립",
@@ -17004,7 +17526,7 @@
           "quote": "로그인용 공기계 플립도 괜찮을까용 a23 추천하셧는데 로그인만 해놓을거라 사양이 더 낮은 것도 괜찮은지 궁금합니다!"
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "채널설정-변경후-조회정체",
@@ -17034,7 +17556,7 @@
           "quote": "천벽에 갇혀버린 채널도 다시 살아날수있나요 .. ? 카테를 이리옴기고 저리옴기고 나라바꾸고 막하다가 .."
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "프로요금제-사용량-비교",
@@ -17070,7 +17592,7 @@
           "quote": "프로 200 계정을 하나 더 만들지 아니며 기존계정을 500으로 업글할지 고민중에 있어서요"
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "픽셀링-관리설치-업데이트오류",
@@ -17109,7 +17631,7 @@
           "from": "image"
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "픽셀링-무료혜택-연장수강생",
@@ -17140,7 +17662,7 @@
           "quote": "픽셀링 설문조사도 했는데 결제하라는 거 보니 무료 2개월 대상이 아니네요ㅠ 5기 신규만 대상이었을까요? 저는 2,3기 + 5기 연장입니다."
         }
       ],
-      "days_open": 35
+      "days_open": 36
     },
     {
       "key": "롱폼-쇼츠-업로드시간",
@@ -17171,7 +17693,7 @@
           "quote": "롱폼과 숏폼을 같이 업로드한다면 업로드 시간을 어떻게 가져가야할까요?? 조교님"
         }
       ],
-      "days_open": 36
+      "days_open": 37
     },
     {
       "key": "수익창출-사업자등록-여부",
@@ -17201,7 +17723,7 @@
           "quote": "조교님들은 다 사업자등록 하신거죠~~?? 수익창출 되신분들도 다사업자등록 하셨나요~~??"
         }
       ],
-      "days_open": 36
+      "days_open": 37
     },
     {
       "key": "연관채널-소실-대응",
@@ -17244,7 +17766,7 @@
           "quote": "항소해봤는데.... 안되더라구요 ㅋㅋ 심각한위반 어쩌고 저쩌고 ㅋㅋ"
         }
       ],
-      "days_open": 36
+      "days_open": 37
     },
     {
       "key": "픽셀링-예약-유튜브업로드누락",
@@ -17275,7 +17797,7 @@
           "quote": "지금 픽셀링 화면에서 예약에 유튜브 업로드가 없는데 지금 잠시 서비스 멈췄나요?"
         }
       ],
-      "days_open": 36
+      "days_open": 37
     },
     {
       "key": "픽셀링-클라우드-용량정리",
@@ -17306,7 +17828,7 @@
           "quote": "픽셀링 클라우드 30G 다 사용했다고 메시지가 왔는데 클라우드는 어떻게 정리하죠? 클라우드안에 필요없는 파일을 지울려고 했는데, 휴지통으로 옮기기만 되더라구여"
         }
       ],
-      "days_open": 36
+      "days_open": 37
     },
     {
       "key": "깡통계정-기기이동-설정순서",
@@ -17337,7 +17859,7 @@
           "quote": "깡통 1.모으는 공폰에 로그인해둔다. 2. 일주일 후 폰에서 비번변경 및 opt 복구용메일 전번 설정 3. 그 후 pc에 로그인해서 일주일이상 묵힌 후에 채널 계설한다. 맞을까요?"
         }
       ],
-      "days_open": 37
+      "days_open": 38
     },
     {
       "key": "챌린지-누락-소급인정",
@@ -17376,7 +17898,7 @@
           "quote": "혹시 챌린지 하다가 4일째 못올렀으면 다시시작하는건가요?ㅜㅜ"
         }
       ],
-      "days_open": 46
+      "days_open": 47
     },
     {
       "key": "평균조회율-조회수-소재판단",
@@ -17407,7 +17929,7 @@
           "quote": "평균 조회율이 높아도 조회수가 낮은것도 소재가 문제일까요"
         }
       ],
-      "days_open": 37
+      "days_open": 38
     },
     {
       "key": "픽셀링-멈춤-되돌리기불가",
@@ -17438,7 +17960,7 @@
           "quote": "음.. 픽셀링 오류 났는데.. 저만 그럴까요.. 지금 멈춰있는 상태에서 고쳐서 다시 해도 되돌릴 수 없다고 나오는데.."
         }
       ],
-      "days_open": 37
+      "days_open": 38
     },
     {
       "key": "픽셀링-자동이어가기-새채팅",
@@ -17468,7 +17990,7 @@
           "quote": "선생님 픽셀링은 자동이어가기하고 새채팅은 안 열고 계속 대화 이어나가도 되나요?"
         }
       ],
-      "days_open": 37
+      "days_open": 38
     },
     {
       "key": "픽셀링-작가자료-읽기오류",
@@ -17514,7 +18036,7 @@
           "quote": "픽셀링에서 이런 오류가 뜨고 꺼지지가 않아서 진행이 안되는데 아시는분 계실까요?"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "픽셀링-지난대화-썸네일표시",
@@ -17551,7 +18073,7 @@
           "quote": "@수강생 이것도 지난 대화도 썸네일까지 볼 수있게 볼수 없게 해서 선택으로 해주면 좋을듯해요 !"
         }
       ],
-      "days_open": 37
+      "days_open": 38
     },
     {
       "key": "필사숙제-미완료-추가제출",
@@ -17581,7 +18103,7 @@
           "quote": "저.. 필사 숙제 18개 남았는데 다하고 카페에 올려도 되나여? 아쉽네여 ㅠㅠ"
         }
       ],
-      "days_open": 37
+      "days_open": 38
     },
     {
       "key": "뉴픽셀링-모바일-사용가능시점",
@@ -17612,7 +18134,7 @@
           "quote": "저 뉴픽셀링 모바일에서 아직 사용 안되는거 맞지요? 지난 23일에 다음주쯤 가능하다 룰쌤께서 말씀하신거 본거 같아서요~"
         }
       ],
-      "days_open": 38
+      "days_open": 39
     },
     {
       "key": "게릴라강의-녹화-누락",
@@ -17658,7 +18180,7 @@
           "quote": "10월 20일이랑 23일 양봉여리님 깡통계정 게릴라 강의 하신건 영상이 안올라오는건가요?"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "롱폼-작가이미지-페르소나불일치",
@@ -17689,7 +18211,7 @@
           "quote": "인트로 뒷부분에 제 페르소나(아름다운 여인) 넣어서 만들건데, 뒷부분은 이렇게 60대 작가가 나오는데 어떻게 하면 될까요? 차라리 페르소나를 이 60대 작가로 바꾸는게 나을까요?"
         }
       ],
-      "days_open": 39
+      "days_open": 40
     },
     {
       "key": "썰채널-기사사진-밈수집",
@@ -17720,7 +18242,7 @@
           "quote": "썰채널을 해보고싶은데 기사사진이나 밈들은 어디서 다 들고와서 하는건가요?? 하나씩 수작업으로 기사사진이나 밈을 찾아서 집어넣지는않아보이는데.."
         }
       ],
-      "days_open": 39
+      "days_open": 40
     },
     {
       "key": "왕초보강의-화면크기-재업",
@@ -17757,7 +18279,7 @@
           "quote": "일단 픽셀링에서는 잘 나옵니당 !"
         }
       ],
-      "days_open": 39
+      "days_open": 40
     },
     {
       "key": "픽셀링-gpt-복수기기",
@@ -17788,7 +18310,7 @@
           "quote": "삼성 윈도우 노트북이랑 맥북에 똑같은 아이디랑 계정으로 픽셀링, gpt 로그인해서 돌려도 괜찮죠??"
         }
       ],
-      "days_open": 39
+      "days_open": 40
     },
     {
       "key": "픽셀링-도구연결-복구실패",
@@ -17832,7 +18354,7 @@
           "quote": "고객 지원 문의 후 답변받은대로 해봤는데 여전히 해결되지 않아서.. 확인 부탁드려도 될까요?"
         }
       ],
-      "days_open": 39
+      "days_open": 40
     },
     {
       "key": "픽셀링-모델선택-불가",
@@ -17893,7 +18415,7 @@
           "quote": "픽셀링에서 새채팅치면 ASTRA SOL바꾸는게 밑에 있었는데 지금 안보여서 기본모델이라고 있는곳을 누르면 클릭이 안되고 있는데"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "픽셀링-영상생성-gpu",
@@ -17924,7 +18446,7 @@
           "quote": "픽셀링에서 Astra로 영상을 생성할 때, 인터넷으로 서버에 요청하는 방식일까요 아니면 프로그램이 컴퓨터의 GPU를 직접 사용하는 방식일까요?"
         }
       ],
-      "days_open": 39
+      "days_open": 40
     },
     {
       "key": "가족계정-크롬프로필-분리",
@@ -17955,7 +18477,7 @@
           "quote": "남편 구글아이디를 새로 크롬프로필에 로그인 시키는게 좋을까요 .그냥 남편이 크롬 로그인 되어있는데 거기다가 채널을 만들까요? 둘 다 딱히 상관없을려나요"
         }
       ],
-      "days_open": 40
+      "days_open": 41
     },
     {
       "key": "구글-api-과금한도",
@@ -17992,7 +18514,7 @@
           "quote": "저도 자세한거까지는 모르겠고 구글 api가 해킹 당한 모양이예요 누군가가 api를 마구써서 한도정하지 않아 2천달라 나왔다고 하드라고요"
         }
       ],
-      "days_open": 40
+      "days_open": 41
     },
     {
       "key": "인스타-소재영상-가로화면",
@@ -18023,7 +18545,7 @@
           "quote": "인스타에서 소재를 찾아서 영상을 만들려고하는데 화면이 옆으로 길게 나오는 방법이 따로 있나요?"
         }
       ],
-      "days_open": 40
+      "days_open": 41
     },
     {
       "key": "애드센스-비승인-연결변경",
@@ -18054,7 +18576,7 @@
           "quote": "에센 비승인됫는데 상담사한테남겻더니 기다리라고만하고 벌써 5일째인데요 ㅠㅠ 연결변경누르고 새 계정으로연결하는게더나을까요??"
         }
       ],
-      "days_open": 42
+      "days_open": 43
     },
     {
       "key": "인스타-비팔노출-감소",
@@ -18091,7 +18613,7 @@
           "quote": "어떤컨텐츠를 어떻게 올렸고 상황이 어떤지 자세하게 설명을 해주셔야 감자조교님이 그나마 좋은답을 주실 수 있지않을까 싶어요"
         }
       ],
-      "days_open": 42
+      "days_open": 43
     },
     {
       "key": "일대일방-정원초과-문의",
@@ -18153,7 +18675,7 @@
           "quote": "@수강생 밍구링님 카톡방이 인원이 다 차서 못들어간다고 나와서요"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "전자책-개정판-재발송",
@@ -18190,7 +18712,7 @@
           "quote": "어 개정판 23일정도라고 저번에 써졌던데.. 아니였나요?"
         }
       ],
-      "days_open": 42
+      "days_open": 43
     },
     {
       "key": "챌린지-늦은가입-참여조건",
@@ -18221,7 +18743,7 @@
           "quote": "저기 혹시 늦게 가입해서 챌린지해도 참여 가능한 부분일까요? 공지엔 11월 30일 종료일 되어있어서요.."
         }
       ],
-      "days_open": 42
+      "days_open": 43
     },
     {
       "key": "픽셀러닝-이어보기-로딩불가",
@@ -18252,7 +18774,7 @@
           "quote": "픽셀러닝에서 한번 본 강의는 다시보기 버튼이 안보이고 이어보기만 보이는데 로딩이 않되네요 ㅠㅠ"
         }
       ],
-      "days_open": 42
+      "days_open": 43
     },
     {
       "key": "픽셀링-업데이트-대화누락",
@@ -18283,7 +18805,7 @@
           "quote": "픽셀링 업데이트 하니 지난 대화가 사라졌어용;;; 다른분들도 그러신가여?"
         }
       ],
-      "days_open": 42
+      "days_open": 43
     },
     {
       "key": "픽셀링-프로젝트-기기간동기화",
@@ -18345,7 +18867,7 @@
           "from": "image"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "vpn-다채널-요금업체",
@@ -18382,7 +18904,7 @@
           "quote": "여섯시에 깡계랑 운영부분 이런거 해소해드리게 한시간만 게릴라할게요.."
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "쇼츠-업로드빈도-판단",
@@ -18413,7 +18935,7 @@
           "quote": "11개 올렸고 쇼츠 조회수가 평균 2천대고 만이 넘는게 하나 있어요 이 데이터로 1일 2쇼츠 해도 될까요? 시니어 타겟이라 구독전환은 높은데 조회수가 조금 약한 느낌이네요"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "쇼츠피드-지연-업로드중단",
@@ -18444,7 +18966,7 @@
           "quote": "요즘 업로드하면 6시간 이상 피드 0뜨다가 쇼츠피드 찔끔찔끔 100 정도 주는데 몇일 업로드 쉬어야될까요?ㅠㅠ"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "쇼핑강의-픽셀링-미게시",
@@ -18475,7 +18997,7 @@
           "quote": "감자님 쇼핑 2강 픽셀링에는 아직 업로드 안되어있어요~~"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "쇼핑태그-스티커-미표시",
@@ -18505,7 +19027,7 @@
           "quote": "난생 첨으로 쇼핑태그 달았는데 스티커가 왜 안달리는걸까요?"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "아스트라-스킬-초보안내",
@@ -18542,7 +19064,7 @@
           "quote": "네넴.. 룰쌤도 저렇게 스킬써서 안하시던데.. 그냥.. 저런 스킬내용이 어느정도는 있어야 룰쌤같은 영상 퀄이 나오는게 아닌가 싶은 생각이 문득 들어서요ㅎ"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "애드센스-사업자-폐업판단",
@@ -18573,7 +19095,7 @@
           "quote": "안녕하세요~ 안쓰는 사업자 폐업 신고할까 하는데 요즘 사업자내기도 어려우니 나중에 에드센스를 위해 살려두는게 나을까요? 경험 있으신분 조언 해 주시면 감사하겠습니다!"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "저작권-2스트라이크-삭제",
@@ -18604,7 +19126,7 @@
           "quote": "얼른 지워버리면 안될까요?ㅠ아직 2스트라이크면 삭제하면 못건다고 들었는데"
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "픽셀링-영상다운로드-지연",
@@ -18635,7 +19157,7 @@
           "quote": "저 인터넷은 잘돼는데 왜 픽셀링에서 영상 다운로드하면 딜레이가 많이 될까요 새로고침/프로그램 업데이트 /새로 켜기 다 했는데 말이죠..."
         }
       ],
-      "days_open": 43
+      "days_open": 44
     },
     {
       "key": "픽셀링-중간파일-용량정리",
@@ -18694,7 +19216,7 @@
           "quote": "픽셀링 용량이 차지가 엄청난데 저기에 저장된걸 그냥 다 지우며 ㄴ될까요? 아니면 픽셀링 프로그램 내에서 삭제하는게 좋을까요? 우아"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "픽셀링-편집자-연결방법",
@@ -18751,7 +19273,7 @@
           "quote": "@수강생 이번주 픽셀링 강의에서 오픈해주세요 !"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "픽셀링-프로젝트-프리셋미적용",
@@ -18801,7 +19323,7 @@
           "quote": "@수강생 룰쌤 프로젝트에서 미리 프리셋 설정해뒀는데 여기서 설정이 바로 안돼고 아래 추가에서 프리셋을 일일히 설정해둬야하는 번거로움이 있는데 수정 부탁드려요 ㅠ"
         }
       ],
-      "days_open": 49
+      "days_open": 50
     },
     {
       "key": "동물명-오표기-수창심사",
@@ -18832,7 +19354,7 @@
           "quote": "의도했던건 아닌데 비단뱀을 아나콘다라고 올렸지뭐에요 수정이 안돼서 설명글 고정댓글에 수정사항 넣었는데 나중에 이거때문에 수창거절된진 않을까요?"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "롤러코스터영상-수창-유지",
@@ -18863,7 +19385,7 @@
           "quote": "영화 애니 키워드로 트래픽도 잡고 엄청 빠져들게 만드는데다 뭔가 3분미만이라 금방 만들수 있을 것 같은데, 이런것도 개인의 견해가 들어간 부분이 없는데 수창이 박탈되진 않을지 무서워서 섣불리 도전을 못하겠어영ㅋㅋㅋ"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "롱폼프로그램-폴더생성-먹통",
@@ -18894,7 +19416,7 @@
           "quote": "반포님 승인되어서 사용해보려고 하니까 폴더생성하면 프로그램이 먹통되는데, 아직 사용 못하는걸까요?"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "수창구매-조회수제로-대응",
@@ -18925,7 +19447,7 @@
           "quote": "수창구매 조회수0 파훼법있을까요? As기간은 지났습니다!"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "시니어롱폼-애니메이션-모델선택",
@@ -18963,7 +19485,7 @@
           "quote": "시니어 롱폼 애니메이션 형식으로 기획중인데 딱 맞는 ai모델을 찾기 어렵네요"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "인스타-봇인식-로그인차단",
@@ -18994,7 +19516,7 @@
           "quote": "인스타계정을 봇으로인식해서 컴터에로그인을 안시키는데 이럴땐 어떻게해야하나요? 폰으로 로그인은되는데 쇼핑영상 이계정으로운영하려고했는데 버리고새로 파야할가요?"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "픽셀링-대본확정-제작전환",
@@ -19053,7 +19575,7 @@
           "quote": "그니까 지침서의 역할과 서브작가의 역할이 겹치지않게 하려면.... 일반 영상 지침서로 만들때는 서브작가가 필요없는거잖아요??"
         }
       ],
-      "days_open": 49
+      "days_open": 50
     },
     {
       "key": "픽셀링-레퍼런스분석-설정차이",
@@ -19084,7 +19606,7 @@
           "quote": "저 순수 궁금한게 픽셀링에 래퍼런스 영상 주고 분석해서 영상 만드는거랑 코덱스에서 만드는거랑 차이가 있던데 픽셀링엔 다른 세팅이 들어가있는 건가용? 결과값 차이가 너무 커서 신기했어요"
         }
       ],
-      "days_open": 44
+      "days_open": 45
     },
     {
       "key": "픽셀링-로그인-문의불가",
@@ -19146,7 +19668,7 @@
           "quote": "지금 픽셀링 계정연결이 안되고 있는데..다른분들 같은 글이 있네요. 계정연결 부탁드립니다"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "롱폼프로그램-기능-사용안내",
@@ -19190,7 +19712,7 @@
           "quote": "2주 특강전까지는 프로그램관련한 질문은 최대한 자제 부탁드려요 2주차에 다 다룰겁니다. 지금 미리드린건 만져보시고 감 익히시라고 드린거에요"
         }
       ],
-      "days_open": 47
+      "days_open": 48
     },
     {
       "key": "수노-정책변경-비용",
@@ -19221,7 +19743,7 @@
           "quote": "요새 수노 정책이 바뀌엇다고 하던데 비용이 좀 들긴하죠?ㅎ"
         }
       ],
-      "days_open": 47
+      "days_open": 48
     },
     {
       "key": "예약영상-삭제-타채널업로드",
@@ -19252,7 +19774,7 @@
           "quote": "저 궁금한게 있어서 한가지 여쭤보겠습니다 채널에 비공개로 예약 올려놨던 영상들을 공개로 돌리기전에 삭제하고 다른채널에 올리면 조회수 안나오나요?"
         }
       ],
-      "days_open": 47
+      "days_open": 48
     },
     {
       "key": "재사용-항소검토-업로드",
@@ -19284,7 +19806,7 @@
           "quote": "재사용 메일 날라와서 항소영상 제출했는데요, 항소 검토 기간 중 영상은 계속 올리는게 맞나요? 조회수 안준다는 이야기가 있어서요😭"
         }
       ],
-      "days_open": 47
+      "days_open": 48
     },
     {
       "key": "ai롱폼-아동등장-수익화",
@@ -19316,7 +19838,7 @@
           "quote": "혹시 시니어사연 이런거 롱폼으로 만들때 ai로 풀영상만드는데 아이가 들어가면 수익창출 위험? 이 있을까요?"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "kie-api-주소설정",
@@ -19347,7 +19869,7 @@
           "quote": "kie 설정했는데 주소를 다시 넣으라고 하는데요 kie api 넣고 밑에 주소는 어떤걸 넣어야 하나요?"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "tts-파열음-제거",
@@ -19378,7 +19900,7 @@
           "quote": "tts 할때 공기 파열음이라 해야하나 그게 계속 생겨서 잡아달라 해도 안잡히는데 꿀팁 있을까여"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "랭킹쇼츠-동물소재-시작기준",
@@ -19409,7 +19931,7 @@
           "quote": "제가 랭킹형 하는데요 동물 소재는 언제부터 써도 될까요? 채널력이 쌓인 다음부터 하라고 들어서 언제쯤이 좋은지 모르겠습니다"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "수창재도전-기존채널-소재이동",
@@ -19446,7 +19968,7 @@
           "quote": "A수창조건 천천히 채우고 일본 팬튜브하던 채널B에 올려볼까 하는데 어떨까요?"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "음악쇼츠-저작권-기획",
@@ -19477,7 +19999,7 @@
           "quote": "질문이 있는데요.. 음악관련 쇼츠를 하려고 생각했는데. 혹시 이건 저작권의 문제가 많을까요? 초보라서요"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "자동업로드-승인검토-차단",
@@ -19514,7 +20036,7 @@
           "quote": "픽셀링에서 사용하는 아스트라이신가용? @수강생 확인 부탁드려요 !"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "플레이리스트-심사중-채널변경",
@@ -19552,7 +20074,7 @@
           "quote": "채널명, 프로필 이미지. 배너 이미지, 언어 영어로 변경할려고 했는데 제미나이한테 물어보니까 심사끝나고 바꾸라는데 심사끝나고 바꿔야 될까요?"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "픽셀링-구버전-다운로드안내",
@@ -19590,7 +20112,7 @@
           "quote": "기존 픽셀링 뉴데스크탑 이라는게 아스트라를 이용하는 새 픽셀링 앱이 아니라, 프리미엄일괄생성 등의 기능이 있던 이전의 픽셀링 앱을 말씀하시는걸까요?"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "픽셀링-자동업로드-연동안내",
@@ -19621,7 +20143,7 @@
           "quote": "혹시 자동업로드 하고 계시는 분들 픽셀링에서 바로 자동업로드까지 진행하고 계신가요?"
         }
       ],
-      "days_open": 48
+      "days_open": 49
     },
     {
       "key": "픽셀링-컴퓨터사용-권한설명",
@@ -19683,7 +20205,7 @@
           "from": "image"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "서브작가-md-등록방법",
@@ -19714,7 +20236,7 @@
           "quote": "md파일을 서브작가로 등록 하는 방법이 어떻게 되용?"
         }
       ],
-      "days_open": 49
+      "days_open": 50
     },
     {
       "key": "쇼츠-음악저작권-경고판단",
@@ -19774,7 +20296,7 @@
           "quote": "pc로 편집할때 음원을 넣으면 저작권떠도 수익이나 지역 차단있어도 문제없으니 계속 올려도된다라고 이해했는데 제가 이해한 게 맞을까요!?"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "썸네일-번호인증-제한",
@@ -19811,7 +20333,7 @@
           "quote": "저도 이거 떠서 그냥 썸네일 지정안했어요. 고수님들은 어찌하고 계실까요?"
         }
       ],
-      "days_open": 49
+      "days_open": 50
     },
     {
       "key": "애드센스-미국세금-명의",
@@ -19842,7 +20364,7 @@
           "quote": "구글 에드센스에 미국 세금 정보 입력할때, 에드센스 가입한 가족 정보로 입력해야 하나요? 아니면 수취받을 계좌의 계좌주 정보를 입력해야하나요?"
         }
       ],
-      "days_open": 49
+      "days_open": 50
     },
     {
       "key": "픽셀링-롱폼-tts정체",
@@ -19873,7 +20395,7 @@
           "quote": "프리미엄롱폼멀티생성으로 비디오편집기가서 tts입히는데 아직도만들고잇는중이에요"
         }
       ],
-      "days_open": 49
+      "days_open": 50
     },
     {
       "key": "ai-플레이리스트-제작안내",
@@ -19904,7 +20426,7 @@
           "quote": "혹시 ai플레이리스트 음악도 알려주시나요? 그런거 하고싶으면 어떡해 해야할지 몰라서요~"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "영화채널-저작권경고-작품확인",
@@ -19942,7 +20464,7 @@
           "quote": "ㄷㄷㄷ 어떤 영화인지 알려주실수 있나요? 다같이 조심해야할것 같네여"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "음원사이트-음악-사용조건",
@@ -19973,7 +20495,7 @@
           "quote": "artlist나 apple music같은 사이트에 등록된 음악은 그냥 넣어서 업로드하면 문제될까요?"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "자동업로드-쇼츠-bgm",
@@ -20004,7 +20526,7 @@
           "quote": "혹시 픽셀링으로 만든영상 코덱스로 유투브 자동업로드 연결하시는 분들 쇼츠 bgm은 미리 입히시나용?"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "픽셀링-업로드-저화질",
@@ -20035,7 +20557,7 @@
           "quote": "픽셀링에서 완성된 영상을 다운받아 채널 업로드 하면 저화질 영상이 업로드 되는데 이거 혹시 해결방법이 있을까요..?"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "해외채널-수익박탈-재도전",
@@ -20066,7 +20588,7 @@
           "quote": "수익 박탈난 채널 가져왔는데 조회수는 잘 안나와요 2500시간만 더 채우면 되는데 이거 도전해도될까요? 아님 새채널 할까요?"
         }
       ],
-      "days_open": 50
+      "days_open": 51
     },
     {
       "key": "과제-구글시트-제출방법",
@@ -20109,7 +20631,7 @@
           "quote": "옹 강의때 제출하면되는거죵?"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "깡계-2단계인증-가이드",
@@ -20140,7 +20662,7 @@
           "quote": "깡계 묵혀둔지 일주일되서 2단계 인증하려고 하는데 가이드는 따로 없는거죠? 양봉여리님 강의말고는요"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "쇼츠-신규영상-조회수제로",
@@ -20171,7 +20693,7 @@
           "quote": "초반 몇개 영상은 천대로 나오고 있다가 새로운 영상 조회수 0인데 제목 바꿔도 똑같고 해서 이런 경우에는 비공개 해야 하나요?"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "애드센스-중복거절-재사용",
@@ -20208,7 +20730,7 @@
           "quote": "이런 경우 거절된 계정도 버려야하나요? 아니면 다시 쓸 수 있나요?"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "저작권-경고-추가업로드",
@@ -20246,7 +20768,7 @@
           "quote": "그냥 업로드하시고 혹시 1번 더받으면 즉시 모든영상 지우고 90일 쉬는걸로"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "크롬-프로필분리-동시접속",
@@ -20277,7 +20799,7 @@
           "quote": "프로필분리해놓은 상태에서 여러 크롬 켜서 같이 유튜브 접속하는건 괜찮을까요 ? 하나씩 만해야할까요 ?"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "픽셀링-프로젝트-버전관리",
@@ -20320,7 +20842,7 @@
           "quote": "그리고 이전버전 새로운버전을 펼쳐서 볼 수있고 이전버전으로도 롤백되면 좋을듯해영"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "해외수창-관련채널-정지",
@@ -20357,7 +20879,7 @@
           "quote": "그리고 연결된 에드센스는 이제 사용불가한가요?"
         }
       ],
-      "days_open": 51
+      "days_open": 52
     },
     {
       "key": "뉴스영상-저작권-사용",
@@ -20387,7 +20909,7 @@
           "quote": "혹시 공중파 뉴스 장면도 저작권으로 떄리나요??"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "대본추출-ip차단-지원",
@@ -20424,7 +20946,7 @@
           "quote": "휴대폰 비행기 모드로 ip바꾼후 핫스팟으로 연결 그리고 트라이 해보시면 어떨실까 싶긴한데 저는 아직 안막혀서 해보지는 않았습니다"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "병렬작업-노트북-다운",
@@ -20455,7 +20977,7 @@
           "quote": "병렬7개돌리니 노트북 다운되네여 저번에 누가 맥북 추천하시던데 병렬15개 부드럽게 된다고 맥북 괜찮나여"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "아스트라-소재변경-결유지",
@@ -20498,7 +21020,7 @@
           "quote": "감동으로 잡도리 해놧는데 갑자기 참교육으로 소재 넣으면 그게 애초에 내가 잘못 사용하는건 아닐까 이런 생각도 들기는햇는데, 우선 덕배님 추천대로 강의 다시 들어봐야겟네욧"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "애드센스-법인선택-정정",
@@ -20529,7 +21051,7 @@
           "quote": "1. 상황: 애드센스 만들 때 \"법인\"으로 해서 pub번호 받음 2. \"개인사업자\"로 했어야 함 질의: 이 경우 어떻게 해야할까요??"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "원테이크-댓글모음-수창거절",
@@ -20560,7 +21082,7 @@
           "quote": "형님들 질문있어용 ㅠㅠ 원테이크로 베스트 댓글 모음하면 수창거절되나유??"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "줌강의-입장공지-누락",
@@ -20591,7 +21113,7 @@
           "quote": "줌강의인것같은데 들어가는 공지내용이 없네요"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "챗지피티-계정전환-채팅목록",
@@ -20628,7 +21150,7 @@
           "quote": "이건 다계정 지피티 운영하시는 분들이 알려주시면 좋겠어요. 저도 계정 한개 더 늘리려고 하는데 마침 질문을 하셨네요"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "픽셀링-tts-크레딧비용",
@@ -20665,7 +21187,7 @@
           "quote": "픽셀링한테 타입캐스트 20만크레딧있어서 천개는 만드니 앞으로 물어보지마라 이 명령을 최상위지침으로 저장시켜하면 더이상 안뜹니다"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "픽셀링-롱폼-필요크레딧",
@@ -20696,7 +21218,7 @@
           "quote": "픽셀링 구버전에서 롱폼 생성시 크레딧 얼마나 있어야할까요? 3,986 있는데 크레딧 부족으로 나와요. 오늘까지 충전 가능하다고 해서요~ 알려주세요~"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "픽셀링-프리셋-원본소리",
@@ -20727,7 +21249,7 @@
           "quote": "아 제가 여쭤봤던건 프리셋 따라 만들라는 채널 영상 소리가 계속 나와요ㅠ"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "해외영상-출처-유통가능",
@@ -20764,7 +21286,7 @@
           "quote": "새 채널 판건데..덕분에..조회수는 계속 오르고는 있는데... 출처달고 계속 해도 되겠죠?!♡"
         }
       ],
-      "days_open": 52
+      "days_open": 53
     },
     {
       "key": "깡계-복구번호-로그인",
@@ -20801,7 +21323,7 @@
           "quote": "깡계 12개 만들면서 이런 경우가 4개나 나와서요 (^^;) 우선 4개는 버리고 세팅을 마쳤어요."
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "쇼츠-공식사운드-pc업로드",
@@ -20838,7 +21360,7 @@
           "quote": "유튜브 공식 사운드로 음원 넣으면 되는거 같길래 방법 찾아봤는데, 이 방법은 폰에서만 가능하고."
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "쇼츠-배경음-모음",
@@ -20869,7 +21391,7 @@
           "quote": "쇼츠에서 많이 쓰이는 배경음 혹시 모여있는 웹사이트 그런곳 있나요?"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "쇼츠-조회수-기준차이",
@@ -20912,7 +21434,7 @@
           "quote": "일단 1만벽 조회수는 유효 조회수가 아니라. 그냥 뻥튀기 조회수 기준이라는 말씀이시네요?"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "쇼핑태그-대가성-표기",
@@ -20956,7 +21478,7 @@
           "quote": "저건 아마 제품 제공받거나한 직촬아닐까 싶어요"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "스튜디오-검토업로드-지연",
@@ -20987,7 +21509,7 @@
           "quote": "혹시 어제부터 유튜브 스튜디오 검토 업로드 너무 느려지는거 저만 그런건가요? 유독 스튜디오만 오류나고 업로드도 너무 더디네요"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "인스타-강의예시-링크",
@@ -21018,7 +21540,7 @@
           "quote": "오늘 룰샘이 보여주신 인스타 물고기 잡는거랑 비둘기가 다시 돌아오는 링크있으신분 공유부탁드려요."
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "재사용-애드센스-삭제",
@@ -21050,7 +21572,7 @@
           "quote": "그 계정 1차 수창신청에서 재사용 벌써 4번째 거절이라..그계정은 포기할까 싶은데 애드센스에 제 정보가 있는데 지금 다른 계정들이 나중에 수창신청하면 관련으로 될까 싶어서요"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "채널분석-실습-설명요청",
@@ -21087,7 +21609,7 @@
           "quote": "채널만 해수창채널사서 가지고 잇지 제대로 할줄 모르니 답답하네요"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "캡컷-화면녹화-위치",
@@ -21117,7 +21639,7 @@
           "quote": "캡컷 화면녹화 탭이 예전에 프로젝트 만들기 하단에 있었는데 안보이네요ㅜ 혹시 어디에 있는지 아시는분 계신가요???"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "픽셀링-업데이트-기능먹통",
@@ -21155,7 +21677,7 @@
           "quote": "저도 먹통이 되서 문의 남겨놓았어요 이유없는 에러가 계속 나더니 에러코드가 뜨면서 아예 멈추네요 ㅜㅜ"
         }
       ],
-      "days_open": 53
+      "days_open": 54
     },
     {
       "key": "대본추출-복수영상-연결",
@@ -21186,7 +21708,7 @@
           "quote": "대본추출하기 눌렸는데...맨 처음 1개만 표시되는데... 다른 영상도 연결되게 나오는 건 어떻게 하나요?"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "랭킹형-화면전환-효과음",
@@ -21217,7 +21739,7 @@
           "quote": "랭킹형 영상 화면전환할때 효과음 뭔지 아시는분...? 구하려해도 뭐라검색해야할지 모르겠네요"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "영상제작-외주-역할분담",
@@ -21248,7 +21770,7 @@
           "quote": "제가 기획, 프리셋 제작하고 남편이 소재찾기, 영상 제작 및 업로드 이렇게 하면 좋을까요? 혹시 경험있으신 분들... 조언을 구합니다!!!"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "캡컷-애덤목소리-재사용",
@@ -21279,7 +21801,7 @@
           "quote": "애덤 성우 목소리 사용하려고 캡컷에 유료 가입했는데. 성우 목소리 다운 받으면 다음 영상부터는 다운받은거 그냥 쓰면 되지 않나요?"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "쿠팡-쇼핑태그-접속장애",
@@ -21316,7 +21838,7 @@
           "quote": "쿠팡파트너스 홈피 자체가 안열리네요? 쿠팡에 일생겼나요?ㅠㅠ"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "픽셀링-교육-접근권한",
@@ -21359,7 +21881,7 @@
           "quote": "카톡 버튼도 눌리지 않아 어디로 연락을 드려야 할지 모르겠습니다. 오늘 주말이라 몰아들으려고 앉았는데 확인 부탁드리겠습니다."
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "픽셀링-설정-원격지원",
@@ -21396,7 +21918,7 @@
           "quote": "넵 ! 해당부분도 기획해보겠습니다 !"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "픽셀링-유튜브-예약업로드",
@@ -21433,7 +21955,7 @@
           "quote": "이런 프로세스는 나오고 몇개 카테고리도 개발중이에요"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "픽셀링-프리셋-검증오류",
@@ -21471,7 +21993,7 @@
           "quote": "픽셀링에서 한건데 왜 프리셋으로 안가지는걸까요?"
         }
       ],
-      "days_open": 54
+      "days_open": 55
     },
     {
       "key": "깡계-기존업로드폰-사용",
@@ -21502,7 +22024,7 @@
           "quote": "깡계는 기존 업로드 하던 (앞으로 안한다면) 폰에서 받아서 해도 안좋겠죠? 완전 공기계여야만 하는거죠?"
         }
       ],
-      "days_open": 55
+      "days_open": 56
     },
     {
       "key": "수창신청-2단계인증-번호재사용",
@@ -21533,7 +22055,7 @@
           "quote": "수창신청하실때 2단계인증에 전화번호는 다른채널에서 사용했던 같은번호 해도 될까요? 관련 으로 엮일까요? ?"
         }
       ],
-      "days_open": 55
+      "days_open": 56
     },
     {
       "key": "팬튜브-플리-시청시간",
@@ -21564,7 +22086,7 @@
           "quote": "제가 지금 팬튜브를 하고있는데, 구독자는 1000명까지는 얼마 안남았는데 유효조회수가 안나오고 있어서 혹시 팬튜브 대상 플리를 만들어서 올려도 시청시간으로 채워지나요?"
         }
       ],
-      "days_open": 55
+      "days_open": 56
     }
   ],
   "orphan_resolved": []

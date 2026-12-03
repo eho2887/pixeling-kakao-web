@@ -27,6 +27,24 @@
       "fetched_at": "2026-10-08T06:55:06.469Z"
     },
     {
+      "id": "2a104f21d60d",
+      "url": "https://open.kakao.com/o/szFUi3Bi",
+      "kind": "web",
+      "title": "픽셀링 등업문의",
+      "site": "open.kakao.com",
+      "thumb": "media/r-c00b1739/link_thumbs/2a104f21d60d.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-03",
+      "last_date": "2026-12-03",
+      "dates": [
+        "2026-12-03"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-03T00:51:10.277Z"
+    },
+    {
       "id": "30e38a279806",
       "url": "https://open.kakao.com/o/s84zHzIh",
       "kind": "web",
