@@ -1,8 +1,31 @@
 {
   "schema_version": 1,
   "room_id": "r-c00b1739",
-  "updated_at": "2026-12-03T10:18:38.935Z",
+  "updated_at": "2026-12-03T11:52:57.677Z",
   "items": [
+    {
+      "id": "3b24dec9dd41",
+      "url": "http://pf.kakao.com/_EJixlG",
+      "kind": "web",
+      "title": "디하클 - (디지털노마드 하이클래스)",
+      "site": "카카오톡채널 - 디하클 - (디지털노마드 하이클래스)",
+      "description": "상위 1%의 노마드들이 모인', '디지털 노마드 하이클래스' 입니다",
+      "thumb": "media/r-c00b1739/link_thumbs/3b24dec9dd41.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-10-08",
+      "last_date": "2026-12-03",
+      "dates": [
+        "2026-10-08",
+        "2026-10-09",
+        "2026-11-10",
+        "2026-12-01",
+        "2026-12-03"
+      ],
+      "mention_count": 5,
+      "contexts": [],
+      "fetched_at": "2026-10-08T06:55:06.469Z"
+    },
     {
       "id": "30e38a279806",
       "url": "https://open.kakao.com/o/s84zHzIh",
@@ -20,28 +43,6 @@
       "mention_count": 1,
       "contexts": [],
       "fetched_at": "2026-12-02T01:29:23.126Z"
-    },
-    {
-      "id": "3b24dec9dd41",
-      "url": "http://pf.kakao.com/_EJixlG",
-      "kind": "web",
-      "title": "디하클 - (디지털노마드 하이클래스)",
-      "site": "카카오톡채널 - 디하클 - (디지털노마드 하이클래스)",
-      "description": "상위 1%의 노마드들이 모인', '디지털 노마드 하이클래스' 입니다",
-      "thumb": "media/r-c00b1739/link_thumbs/3b24dec9dd41.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-10-08",
-      "last_date": "2026-12-01",
-      "dates": [
-        "2026-10-08",
-        "2026-10-09",
-        "2026-11-10",
-        "2026-12-01"
-      ],
-      "mention_count": 4,
-      "contexts": [],
-      "fetched_at": "2026-10-08T06:55:06.469Z"
     },
     {
       "id": "c79aae53be17",
