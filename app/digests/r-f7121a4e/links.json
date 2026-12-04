@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-12-04T02:34:16.459Z",
+  "updated_at": "2026-12-04T09:03:13.140Z",
   "items": [
+    {
+      "id": "319d2219205c",
+      "url": "https://dihabooks.com/book/selfmadeyt",
+      "kind": "web",
+      "title": "날먹 유튜브 수익창출(링링권법, 🥇베스트셀러)",
+      "site": "디하북스",
+      "description": "밍구링링 작가의 전자책 「날먹 유튜브 수익창출(링링권법, 🥇베스트셀러)」 상품 정보입니다.",
+      "thumb": "media/r-f7121a4e/link_thumbs/319d2219205c.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-11-15",
+      "last_date": "2026-12-04",
+      "dates": [
+        "2026-11-15",
+        "2026-12-04"
+      ],
+      "mention_count": 2,
+      "contexts": [],
+      "fetched_at": "2026-11-16T09:37:24.707Z"
+    },
     {
       "id": "f12c896615e5",
       "url": "https://www.youtube.com/watch?v=MUZIIHvmBTo",
@@ -451,25 +471,6 @@
       "mention_count": 1,
       "contexts": [],
       "fetched_at": "2026-11-16T08:52:46.385Z"
-    },
-    {
-      "id": "319d2219205c",
-      "url": "https://dihabooks.com/book/selfmadeyt",
-      "kind": "web",
-      "title": "날먹 유튜브 수익창출(링링권법, 🥇베스트셀러)",
-      "site": "디하북스",
-      "description": "밍구링링 작가의 전자책 「날먹 유튜브 수익창출(링링권법, 🥇베스트셀러)」 상품 정보입니다.",
-      "thumb": "media/r-f7121a4e/link_thumbs/319d2219205c.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-11-15",
-      "last_date": "2026-11-15",
-      "dates": [
-        "2026-11-15"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-11-16T09:37:24.707Z"
     },
     {
       "id": "4a6fe5a468aa",
