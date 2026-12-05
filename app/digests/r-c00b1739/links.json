@@ -4,6 +4,25 @@
   "updated_at": "2026-12-05T11:05:28.217Z",
   "items": [
     {
+      "id": "c69bda683ae5",
+      "url": "http://pf.kakao.com/_jJqwX",
+      "kind": "web",
+      "title": "디하북스",
+      "site": "카카오톡채널 - 디하북스",
+      "description": "상위 1% 디지털 노마드의 서재 디하북스 (채널 추가 필수!)",
+      "thumb": "media/r-c00b1739/link_thumbs/c69bda683ae5.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-05",
+      "last_date": "2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-05T09:25:12.278Z"
+    },
+    {
       "id": "3b24dec9dd41",
       "url": "http://pf.kakao.com/_EJixlG",
       "kind": "web",
