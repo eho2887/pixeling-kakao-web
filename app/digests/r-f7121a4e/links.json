@@ -4,24 +4,6 @@
   "updated_at": "2026-12-05T12:44:36.141Z",
   "items": [
     {
-      "id": "d283d30719a7",
-      "url": "https://open.kakao.com/o/s4VMb5Ui",
-      "kind": "web",
-      "title": "시도남전자책",
-      "site": "open.kakao.com",
-      "thumb": "media/r-f7121a4e/link_thumbs/d283d30719a7.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-12-05",
-      "last_date": "2026-12-05",
-      "dates": [
-        "2026-12-05"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-12-05T12:44:36.141Z"
-    },
-    {
       "id": "78e7464fea5e",
       "url": "https://chromewebstore.google.com/detail/faglepdniaalgbkakcbhioblejlfoihn",
       "kind": "web",
