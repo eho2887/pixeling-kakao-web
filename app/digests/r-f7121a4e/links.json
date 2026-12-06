@@ -4,6 +4,41 @@
   "updated_at": "2026-12-06T15:00:52.415Z",
   "items": [
     {
+      "id": "910d7f92ffd9",
+      "url": "https://www.youtube.com/@%EB%88%84%EB%88%84%EC%8A%88%EC%8A%8817/videos",
+      "kind": "youtube",
+      "site": "youtube.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-06T15:00:52.415Z"
+    },
+    {
+      "id": "0fbd4f028657",
+      "url": "https://www.youtube.com/watch?v=WefoXNgurlM",
+      "kind": "youtube",
+      "title": "일론 머스크 최신 고백, 마침내 '신'을 인정하다… \"우주는 가짜 게임\"",
+      "site": "YouTube",
+      "author": "퍼플아이즈",
+      "thumb": "media/r-f7121a4e/link_thumbs/0fbd4f028657.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-06",
+      "last_date": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-06T15:00:52.415Z"
+    },
+    {
       "id": "78e7464fea5e",
       "url": "https://chromewebstore.google.com/detail/faglepdniaalgbkakcbhioblejlfoihn",
       "kind": "web",
