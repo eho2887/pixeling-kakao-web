@@ -1,8 +1,32 @@
 {
   "schema_version": 1,
   "room_id": "r-c00b1739",
-  "updated_at": "2026-12-06T11:17:27.054Z",
+  "updated_at": "2026-12-07T07:08:03.969Z",
   "items": [
+    {
+      "id": "beb292c3292a",
+      "url": "https://open.kakao.com/o/sg4Df2Oi",
+      "kind": "web",
+      "title": "의정뷰",
+      "site": "open.kakao.com",
+      "thumb": "media/r-c00b1739/link_thumbs/beb292c3292a.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-10-10",
+      "last_date": "2026-12-07",
+      "dates": [
+        "2026-10-10",
+        "2026-10-13",
+        "2026-10-14",
+        "2026-10-15",
+        "2026-10-21",
+        "2026-11-28",
+        "2026-12-07"
+      ],
+      "mention_count": 8,
+      "contexts": [],
+      "fetched_at": "2026-10-10T06:09:06.189Z"
+    },
     {
       "id": "c69bda683ae5",
       "url": "http://pf.kakao.com/_jJqwX",
@@ -80,29 +104,6 @@
       "mention_count": 2,
       "contexts": [],
       "fetched_at": "2026-11-29T07:11:44.559Z"
-    },
-    {
-      "id": "beb292c3292a",
-      "url": "https://open.kakao.com/o/sg4Df2Oi",
-      "kind": "web",
-      "title": "의정뷰",
-      "site": "open.kakao.com",
-      "thumb": "media/r-c00b1739/link_thumbs/beb292c3292a.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-10-10",
-      "last_date": "2026-11-28",
-      "dates": [
-        "2026-10-10",
-        "2026-10-13",
-        "2026-10-14",
-        "2026-10-15",
-        "2026-10-21",
-        "2026-11-28"
-      ],
-      "mention_count": 7,
-      "contexts": [],
-      "fetched_at": "2026-10-10T06:09:06.189Z"
     },
     {
       "id": "21d0c4de6e0f",
