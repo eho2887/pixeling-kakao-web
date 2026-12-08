@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-12-07T11:58:00.941Z",
+  "updated_at": "2026-12-08T09:23:06.818Z",
   "items": [
+    {
+      "id": "248b3353aec0",
+      "url": "https://so.douyin.com/",
+      "kind": "web",
+      "title": "抖音搜索",
+      "site": "so.douyin.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-11-14",
+      "last_date": "2026-12-08",
+      "dates": [
+        "2026-11-14",
+        "2026-12-08"
+      ],
+      "mention_count": 2,
+      "contexts": [],
+      "fetched_at": "2026-11-16T12:25:22.924Z"
+    },
     {
       "id": "910d7f92ffd9",
       "url": "https://www.youtube.com/@%EB%88%84%EB%88%84%EC%8A%88%EC%8A%8817/videos",
@@ -599,23 +617,6 @@
       "mention_count": 4,
       "contexts": [],
       "fetched_at": "2026-10-13T10:38:20.739Z"
-    },
-    {
-      "id": "248b3353aec0",
-      "url": "https://so.douyin.com/",
-      "kind": "web",
-      "title": "抖音搜索",
-      "site": "so.douyin.com",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-11-14",
-      "last_date": "2026-11-14",
-      "dates": [
-        "2026-11-14"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-11-16T12:25:22.924Z"
     },
     {
       "id": "f99b4fdf3e4d",
