@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
   "room_id": "r-c00b1739",
-  "updated_at": "2026-12-09T01:57:15.552Z",
+  "updated_at": "2026-12-09T04:06:49.004Z",
   "items": [
+    {
+      "id": "c658b9e4cbbf",
+      "url": "https://open.kakao.com/o/stU9vRth",
+      "kind": "web",
+      "title": "룰루랄라 쇼츠투벤츠 상담방",
+      "site": "open.kakao.com",
+      "thumb": "media/r-c00b1739/link_thumbs/c658b9e4cbbf.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-11-16",
+      "last_date": "2026-12-09",
+      "dates": [
+        "2026-11-16",
+        "2026-12-09"
+      ],
+      "mention_count": 2,
+      "contexts": [],
+      "fetched_at": "2026-11-16T14:03:49.853Z"
+    },
     {
       "id": "beb292c3292a",
       "url": "https://open.kakao.com/o/sg4Df2Oi",
@@ -371,24 +390,6 @@
       "mention_count": 1,
       "contexts": [],
       "fetched_at": "2026-11-17T17:53:53.969Z"
-    },
-    {
-      "id": "c658b9e4cbbf",
-      "url": "https://open.kakao.com/o/stU9vRth",
-      "kind": "web",
-      "title": "룰루랄라 쇼츠투벤츠 상담방",
-      "site": "open.kakao.com",
-      "thumb": "media/r-c00b1739/link_thumbs/c658b9e4cbbf.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-11-16",
-      "last_date": "2026-11-16",
-      "dates": [
-        "2026-11-16"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-11-16T14:03:49.853Z"
     },
     {
       "id": "df205645cbc1",
