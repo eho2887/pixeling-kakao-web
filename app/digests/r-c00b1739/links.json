@@ -4,6 +4,22 @@
   "updated_at": "2026-12-10T06:19:37.493Z",
   "items": [
     {
+      "id": "efbff6f7db15",
+      "url": "https://chromewebstore.google.com/detail/muse-from-meta/jnakhhjmpmoohbjgfccbccfoifnmbdjd",
+      "kind": "web",
+      "site": "chromewebstore.google.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-10T02:40:19.633Z"
+    },
+    {
       "id": "c658b9e4cbbf",
       "url": "https://open.kakao.com/o/stU9vRth",
       "kind": "web",

@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-12-10T15:12:54.355Z",
+  "updated_at": "2026-12-10T15:33:05.507Z",
   "items": [
+    {
+      "id": "99681e29f6d5",
+      "url": "https://muse.ai/join",
+      "kind": "web",
+      "title": "Muse — Your Personal AI Agent",
+      "site": "Muse",
+      "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+      "thumb": "media/r-f7121a4e/link_thumbs/99681e29f6d5.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-11",
+      "dates": [
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "mention_count": 66,
+      "contexts": [],
+      "fetched_at": "2026-12-10T01:33:23.149Z"
+    },
     {
       "id": "436271bfac73",
       "url": "https://open.kakao.com/o/sYN4pUuh",
