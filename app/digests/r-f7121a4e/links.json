@@ -25,6 +25,41 @@
       "fetched_at": "2026-12-10T01:33:23.149Z"
     },
     {
+      "id": "832d5afcf285",
+      "url": "https://www.youtube.com/@HoodieGuyStories",
+      "kind": "youtube",
+      "site": "youtube.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-12",
+      "last_date": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-12T05:02:16.575Z"
+    },
+    {
+      "id": "61b3d6cd07e5",
+      "url": "https://link.vooy.com/invite?invite_code=VY-QGDB-TSRL&fallback_desktop=https%3A%2F%2Fapp.vooy.com%2Finvite%2FVY-QGDB-TSRL",
+      "kind": "web",
+      "title": "친구가 Vooy에 초대했어요",
+      "site": "Vooy",
+      "description": "익숙한 메신저에서 가볍게 부탁하는 일상 AI, 초대받은 분만 시작할 수 있어요.",
+      "thumb": "media/r-f7121a4e/link_thumbs/61b3d6cd07e5.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-12",
+      "last_date": "2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-11T15:47:01.046Z"
+    },
+    {
       "id": "436271bfac73",
       "url": "https://open.kakao.com/o/sYN4pUuh",
       "kind": "web",
