@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-12-12T13:08:54.946Z",
+  "updated_at": "2026-12-12T17:06:41.804Z",
   "items": [
     {
       "id": "99681e29f6d5",
@@ -14,13 +14,14 @@
       "reachable": true,
       "private": false,
       "first_date": "2026-12-10",
-      "last_date": "2026-12-12",
+      "last_date": "2026-12-13",
       "dates": [
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-13"
       ],
-      "mention_count": 94,
+      "mention_count": 95,
       "contexts": [],
       "fetched_at": "2026-12-10T01:33:23.149Z"
     },
