@@ -28,6 +28,25 @@
       "fetched_at": "2026-12-10T01:33:23.149Z"
     },
     {
+      "id": "1f9a00195baa",
+      "url": "https://open.kakao.com/o/gwkVPyGf",
+      "kind": "web",
+      "title": "숏천모(유튜브 쇼츠, 인스타릴스로 월천만원 벌기 모임)",
+      "site": "open.kakao.com",
+      "description": "#유튜브 #쇼츠 #페이스북 #인스타그램 #비디오스튜 #쿠팡파트너스 #미드저니 #뉴스픽 #짤블로그 #인스타그램 #릴스",
+      "thumb": "media/r-f7121a4e/link_thumbs/1f9a00195baa.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-16",
+      "last_date": "2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-16T06:49:40.783Z"
+    },
+    {
       "id": "c67555d9a1cf",
       "url": "https://www.youtube.com/@%EC%98%A4%EB%8A%98%EC%97%AC%EC%9A%B4/shorts",
       "kind": "youtube",
