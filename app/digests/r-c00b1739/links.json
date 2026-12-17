@@ -4,24 +4,6 @@
   "updated_at": "2026-12-16T13:34:19.250Z",
   "items": [
     {
-      "id": "3a04966b7bab",
-      "url": "https://open.kakao.com/o/ggZPbSmi",
-      "kind": "web",
-      "title": "(디하클) 시크릿방 💕 시즌 2",
-      "site": "open.kakao.com",
-      "thumb": "media/r-c00b1739/link_thumbs/3a04966b7bab.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-12-16",
-      "last_date": "2026-12-16",
-      "dates": [
-        "2026-12-16"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-12-15T15:31:01.285Z"
-    },
-    {
       "id": "fa5afe53d19c",
       "url": "https://open.kakao.com/o/gM0m5iUf",
       "kind": "web",
