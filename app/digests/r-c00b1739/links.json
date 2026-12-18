@@ -4,6 +4,25 @@
   "updated_at": "2026-12-18T13:22:27.817Z",
   "items": [
     {
+      "id": "d379589afe70",
+      "url": "https://dihabooks.com/book/potato",
+      "kind": "web",
+      "title": "하루 20분 월 100만원 더 버는 쇼핑 릴스 치트키 (얼리버드 할인)",
+      "site": "디하북스",
+      "description": "해당 전자책은 국립중앙도서관에서 ISBN을 발급 받은 '면세' 도서 상품입니다.",
+      "thumb": "media/r-c00b1739/link_thumbs/d379589afe70.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-18",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-18T04:41:05.282Z"
+    },
+    {
       "id": "c69bda683ae5",
       "url": "http://pf.kakao.com/_jJqwX",
       "kind": "web",
