@@ -1,8 +1,33 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-12-18T13:22:27.817Z",
+  "updated_at": "2026-12-18T14:53:21.337Z",
   "items": [
+    {
+      "id": "99681e29f6d5",
+      "url": "https://muse.ai/join",
+      "kind": "web",
+      "title": "Muse — Your Personal AI Agent",
+      "site": "Muse",
+      "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
+      "thumb": "media/r-f7121a4e/link_thumbs/99681e29f6d5.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-10",
+      "last_date": "2026-12-18",
+      "dates": [
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-18"
+      ],
+      "mention_count": 102,
+      "contexts": [],
+      "fetched_at": "2026-12-10T01:33:23.149Z"
+    },
     {
       "id": "d379589afe70",
       "url": "https://dihabooks.com/book/potato",
@@ -40,30 +65,6 @@
       "mention_count": 1,
       "contexts": [],
       "fetched_at": "2026-12-17T12:26:24.615Z"
-    },
-    {
-      "id": "99681e29f6d5",
-      "url": "https://muse.ai/join",
-      "kind": "web",
-      "title": "Muse — Your Personal AI Agent",
-      "site": "Muse",
-      "description": "Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.",
-      "thumb": "media/r-f7121a4e/link_thumbs/99681e29f6d5.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-12-10",
-      "last_date": "2026-12-16",
-      "dates": [
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-12",
-        "2026-12-13",
-        "2026-12-15",
-        "2026-12-16"
-      ],
-      "mention_count": 101,
-      "contexts": [],
-      "fetched_at": "2026-12-10T01:33:23.149Z"
     },
     {
       "id": "1f9a00195baa",
