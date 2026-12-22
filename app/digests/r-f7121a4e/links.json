@@ -4,6 +4,23 @@
   "updated_at": "2026-12-22T15:11:39.079Z",
   "items": [
     {
+      "id": "3b5dc9d60637",
+      "url": "https://support.google.com/youtube/thread/482113939",
+      "kind": "web",
+      "title": "🚨 [FIXED] YouTube Shorts show 0 views or sudden drop in views - YouTube 커뮤니티",
+      "site": "support.google.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-22",
+      "last_date": "2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-22T04:17:46.886Z"
+    },
+    {
       "id": "99681e29f6d5",
       "url": "https://muse.ai/join",
       "kind": "web",
