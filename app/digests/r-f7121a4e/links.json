@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2026-12-25T22:55:06.862Z",
+  "updated_at": "2026-12-25T23:42:28.091Z",
   "items": [
     {
       "id": "99681e29f6d5",
@@ -32,6 +32,22 @@
       "mention_count": 117,
       "contexts": [],
       "fetched_at": "2026-12-10T01:33:23.149Z"
+    },
+    {
+      "id": "a0cae93c1f96",
+      "url": "https://www.youtube.com/@shirusekaii",
+      "kind": "youtube",
+      "site": "youtube.com",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-25",
+      "last_date": "2026-12-25",
+      "dates": [
+        "2026-12-25"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-25T22:55:06.862Z"
     },
     {
       "id": "ac599ea6d34c",
