@@ -4,6 +4,45 @@
   "updated_at": "2026-12-29T03:01:33.314Z",
   "items": [
     {
+      "id": "2a104f21d60d",
+      "url": "https://open.kakao.com/o/szFUi3Bi",
+      "kind": "web",
+      "title": "픽셀링 등업문의",
+      "site": "open.kakao.com",
+      "thumb": "media/r-c00b1739/link_thumbs/2a104f21d60d.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-03",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-03",
+        "2026-12-07",
+        "2026-12-16",
+        "2026-12-29"
+      ],
+      "mention_count": 4,
+      "contexts": [],
+      "fetched_at": "2026-12-03T00:51:10.277Z"
+    },
+    {
+      "id": "e623de9eef56",
+      "url": "https://open.kakao.com/o/g0vrsGNi",
+      "kind": "web",
+      "title": "(전체반) [쇼츠투벤츠] 5기 (1~5기 통합방)",
+      "site": "open.kakao.com",
+      "thumb": "media/r-c00b1739/link_thumbs/e623de9eef56.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-29",
+      "last_date": "2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-28T17:01:41.711Z"
+    },
+    {
       "id": "e4b958abbc08",
       "url": "https://codex-resets.com/",
       "kind": "web",
