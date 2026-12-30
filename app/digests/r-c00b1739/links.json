@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
   "room_id": "r-c00b1739",
-  "updated_at": "2026-12-30T01:39:14.647Z",
+  "updated_at": "2026-12-30T03:04:55.811Z",
   "items": [
+    {
+      "id": "c658b9e4cbbf",
+      "url": "https://open.kakao.com/o/stU9vRth",
+      "kind": "web",
+      "title": "룰루랄라 쇼츠투벤츠 상담방",
+      "site": "open.kakao.com",
+      "thumb": "media/r-c00b1739/link_thumbs/c658b9e4cbbf.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-11-16",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-11-16",
+        "2026-12-09",
+        "2026-12-30"
+      ],
+      "mention_count": 3,
+      "contexts": [],
+      "fetched_at": "2026-11-16T14:03:49.853Z"
+    },
     {
       "id": "752237967070",
       "url": "https://codex-resets.com/ko",
@@ -208,25 +228,6 @@
       "mention_count": 1,
       "contexts": [],
       "fetched_at": "2026-12-10T02:40:19.633Z"
-    },
-    {
-      "id": "c658b9e4cbbf",
-      "url": "https://open.kakao.com/o/stU9vRth",
-      "kind": "web",
-      "title": "룰루랄라 쇼츠투벤츠 상담방",
-      "site": "open.kakao.com",
-      "thumb": "media/r-c00b1739/link_thumbs/c658b9e4cbbf.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-11-16",
-      "last_date": "2026-12-09",
-      "dates": [
-        "2026-11-16",
-        "2026-12-09"
-      ],
-      "mention_count": 2,
-      "contexts": [],
-      "fetched_at": "2026-11-16T14:03:49.853Z"
     },
     {
       "id": "beb292c3292a",
