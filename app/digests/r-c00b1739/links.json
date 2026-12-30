@@ -4,6 +4,25 @@
   "updated_at": "2026-12-30T06:48:25.295Z",
   "items": [
     {
+      "id": "012810fec2cc",
+      "url": "https://open.kakao.com/o/goShEsJg",
+      "kind": "web",
+      "title": "숏천모 2번방 (유튜브 쇼츠로 월천만원 벌기 모임)",
+      "site": "open.kakao.com",
+      "description": "#유튜브 #쇼츠 #페이스북 #인스타그램 #비디오스튜 #쿠팡파트너스 #미드저니 #짤스튜디오 #짤블로그 #인스타그램 #릴스",
+      "thumb": "media/r-c00b1739/link_thumbs/012810fec2cc.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-30",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-30T06:48:25.295Z"
+    },
+    {
       "id": "c658b9e4cbbf",
       "url": "https://open.kakao.com/o/stU9vRth",
       "kind": "web",
