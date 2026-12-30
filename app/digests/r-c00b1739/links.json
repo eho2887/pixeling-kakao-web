@@ -1,8 +1,29 @@
 {
   "schema_version": 1,
   "room_id": "r-c00b1739",
-  "updated_at": "2026-12-30T00:10:25.390Z",
+  "updated_at": "2026-12-30T01:39:14.647Z",
   "items": [
+    {
+      "id": "752237967070",
+      "url": "https://codex-resets.com/ko",
+      "kind": "web",
+      "title": "Codex 사용 한도 리셋 추적 및 기록 | Codex Resets",
+      "site": "Codex Resets",
+      "description": "최신 OpenAI Codex 사용 한도 리셋과 리셋 기록을 확인하고, 새로운 리셋이 발표되면 알림을 받으세요.",
+      "thumb": "media/r-c00b1739/link_thumbs/752237967070.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-10-11",
+      "last_date": "2026-12-30",
+      "dates": [
+        "2026-10-11",
+        "2026-10-13",
+        "2026-12-30"
+      ],
+      "mention_count": 3,
+      "contexts": [],
+      "fetched_at": "2026-10-11T09:54:44.791Z"
+    },
     {
       "id": "2a104f21d60d",
       "url": "https://open.kakao.com/o/szFUi3Bi",
@@ -1964,26 +1985,6 @@
       "mention_count": 1,
       "contexts": [],
       "fetched_at": "2026-10-13T06:53:02.163Z"
-    },
-    {
-      "id": "752237967070",
-      "url": "https://codex-resets.com/ko",
-      "kind": "web",
-      "title": "Codex 사용 한도 리셋 추적 및 기록 | Codex Resets",
-      "site": "Codex Resets",
-      "description": "최신 OpenAI Codex 사용 한도 리셋과 리셋 기록을 확인하고, 새로운 리셋이 발표되면 알림을 받으세요.",
-      "thumb": "media/r-c00b1739/link_thumbs/752237967070.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-10-11",
-      "last_date": "2026-10-13",
-      "dates": [
-        "2026-10-11",
-        "2026-10-13"
-      ],
-      "mention_count": 2,
-      "contexts": [],
-      "fetched_at": "2026-10-11T09:54:44.791Z"
     },
     {
       "id": "519145787ddb",
