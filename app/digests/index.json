@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01T21:02:15.453Z",
+  "updated_at": "2027-01-01T23:39:59.491Z",
   "items": [
     {
       "room_id": "r-c00b1739",
@@ -17,7 +17,7 @@
       "label": "쇼츠투벤츠 통합반",
       "date": "2027-01-01",
       "title": "[쇼츠투벤츠 통합반] 1/1(금) 하루 정리",
-      "revision": 3,
+      "revision": 4,
       "file": "r-f7121a4e/2027-01-01.json"
     },
     {
