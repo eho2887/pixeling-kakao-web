@@ -4,6 +4,62 @@
   "updated_at": "2027-01-01T03:41:49.076Z",
   "items": [
     {
+      "id": "e072cc28060b",
+      "url": "https://pf.kakao.com/_jJqwX",
+      "kind": "web",
+      "title": "디하북스",
+      "site": "카카오톡채널 - 디하북스",
+      "description": "상위 1% 디지털 노마드의 서재 디하북스 (채널 추가 필수!)",
+      "thumb": "media/r-c00b1739/link_thumbs/e072cc28060b.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-31",
+      "last_date": "2027-01-01",
+      "dates": [
+        "2026-12-31",
+        "2027-01-01"
+      ],
+      "mention_count": 3,
+      "contexts": [],
+      "fetched_at": "2026-12-31T09:46:57.988Z"
+    },
+    {
+      "id": "00d94e0373b6",
+      "url": "https://dihabooks-coupon.vercel.app/swing",
+      "kind": "web",
+      "title": "디하북스 쿠폰 받기",
+      "site": "dihabooks-coupon.vercel.app",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-31T09:46:57.988Z"
+    },
+    {
+      "id": "be4380d08a79",
+      "url": "https://dihabooks.com/book/swing1000",
+      "kind": "web",
+      "title": "해짜 유통으로 월천 찍어보기 (얼리버드 할인)",
+      "site": "디하북스",
+      "description": "해당 전자책은 국립중앙도서관에서 ISBN을 발급 받은 '면세' 도서 상품입니다.",
+      "thumb": "media/r-c00b1739/link_thumbs/be4380d08a79.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-31",
+      "last_date": "2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "mention_count": 1,
+      "contexts": [],
+      "fetched_at": "2026-12-31T09:46:57.988Z"
+    },
+    {
       "id": "012810fec2cc",
       "url": "https://open.kakao.com/o/goShEsJg",
       "kind": "web",
