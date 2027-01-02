@@ -1,8 +1,28 @@
 {
   "schema_version": 1,
   "room_id": "r-f7121a4e",
-  "updated_at": "2027-01-02T05:39:29.306Z",
+  "updated_at": "2027-01-02T09:10:19.252Z",
   "items": [
+    {
+      "id": "e072cc28060b",
+      "url": "https://pf.kakao.com/_jJqwX",
+      "kind": "web",
+      "title": "디하북스",
+      "site": "카카오톡채널 - 디하북스",
+      "description": "상위 1% 디지털 노마드의 서재 디하북스 (채널 추가 필수!)",
+      "thumb": "media/r-f7121a4e/link_thumbs/e072cc28060b.jpg",
+      "reachable": true,
+      "private": false,
+      "first_date": "2026-12-18",
+      "last_date": "2027-01-02",
+      "dates": [
+        "2026-12-18",
+        "2027-01-02"
+      ],
+      "mention_count": 2,
+      "contexts": [],
+      "fetched_at": "2026-12-17T15:30:40.861Z"
+    },
     {
       "id": "03d23d1291e1",
       "url": "https://stacher.io/",
@@ -244,25 +264,6 @@
       "mention_count": 3,
       "contexts": [],
       "fetched_at": "2026-12-17T12:26:24.615Z"
-    },
-    {
-      "id": "e072cc28060b",
-      "url": "https://pf.kakao.com/_jJqwX",
-      "kind": "web",
-      "title": "디하북스",
-      "site": "카카오톡채널 - 디하북스",
-      "description": "상위 1% 디지털 노마드의 서재 디하북스 (채널 추가 필수!)",
-      "thumb": "media/r-f7121a4e/link_thumbs/e072cc28060b.jpg",
-      "reachable": true,
-      "private": false,
-      "first_date": "2026-12-18",
-      "last_date": "2026-12-18",
-      "dates": [
-        "2026-12-18"
-      ],
-      "mention_count": 1,
-      "contexts": [],
-      "fetched_at": "2026-12-17T15:30:40.861Z"
     },
     {
       "id": "c69bda683ae5",
